@@ -1,6 +1,6 @@
 {
   "source": "web-discovery",
-  "lastSearchedAt": "2026-11-28T08:55:16.266Z",
+  "lastSearchedAt": "2026-11-29T08:47:47.139Z",
   "seen": {
     "https://zhuanlan.zhihu.com/p/2104578991680131880": {
       "signature": "e55162e5521241410ffaaa9f84e8f68cd228f13a",
@@ -158,9 +158,9 @@
       "processedAt": "2026-11-27T09:41:33.352Z"
     },
     "https://www.youtube.com/watch?v=DbrVRCY41wY": {
-      "signature": "a8a61a6afebf3385efafcb4855f40ed575f2e0a5",
+      "signature": "ce86eb18cee767a1e9bc71028ae0b4d4e032e618",
       "status": "ignored",
-      "processedAt": "2026-11-28T08:55:16.266Z"
+      "processedAt": "2026-11-29T08:47:47.139Z"
     },
     "https://www.taptap.cn/moment/871461594016514690?group_id=889517": {
       "signature": "12e2b4ec425d03fa8c30a2eddec328238a4c7017",
@@ -173,9 +173,24 @@
       "processedAt": "2026-11-28T08:55:16.266Z"
     },
     "https://collabo-cafe.com/zh-hans/events/collabo/wutheringwaves-shop-tieup-pizza-hut-2026-2027": {
-      "signature": "2afd85613636018840a510612b58d8a1cb4e0f77",
+      "signature": "031b14c78c52a7e58bc5b011808236e8a08fdba9",
       "status": "ignored",
-      "processedAt": "2026-11-28T08:55:16.266Z"
+      "processedAt": "2026-11-29T08:47:47.139Z"
+    },
+    "https://wuwa.huijiwiki.com/wiki/%E8%81%94%E5%8A%A8%E5%88%97%E8%A1%A8": {
+      "signature": "874163add76c633d3a9e5e3fba40c70da1b585da",
+      "status": "ignored",
+      "processedAt": "2026-11-29T08:47:47.139Z"
+    },
+    "https://www.iwafu.com/cn/events/1037908": {
+      "signature": "e3b4a7ee89c188849306c75f6ce5c04b612f7276",
+      "status": "ignored",
+      "processedAt": "2026-11-29T08:47:47.139Z"
+    },
+    "https://www.gamersky.com/news/202611/2255344.shtml": {
+      "signature": "28353a277b520f453259013d7c30dc2212109493",
+      "status": "ignored",
+      "processedAt": "2026-11-29T08:47:47.139Z"
     }
   },
   "pending": [],
@@ -279,7 +294,17 @@
       "errors": 0,
       "searchCredits": 6,
       "scrapeCredits": 5
+    },
+    {
+      "at": "2026-11-29T08:47:47.139Z",
+      "results": 30,
+      "candidates": 5,
+      "processed": 5,
+      "imported": 0,
+      "errors": 0,
+      "searchCredits": 6,
+      "scrapeCredits": 5
     }
   ],
-  "totalEstimatedCredits": 105
+  "totalEstimatedCredits": 116
 }
