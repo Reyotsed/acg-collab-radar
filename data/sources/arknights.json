@@ -763,6 +763,12 @@
       "processedAt": "2026-11-16T07:59:20.147Z",
       "reason": "标题未命中候选词"
     },
+    "6239": {
+      "status": "ignored",
+      "contentHash": "c4ddfac97bc2eaa3a8e3d96ac9cd10be969879ab",
+      "processedAt": "2026-11-30T09:52:35.686Z",
+      "reason": "标题未命中候选词"
+    },
     "6242": {
       "status": "ignored",
       "contentHash": "8a0e89e6c98723ac75af98f77efe47300962d809",

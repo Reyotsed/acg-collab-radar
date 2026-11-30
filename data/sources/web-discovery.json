@@ -1,6 +1,6 @@
 {
   "source": "web-discovery",
-  "lastSearchedAt": "2026-11-29T08:47:47.139Z",
+  "lastSearchedAt": "2026-11-30T09:52:38.697Z",
   "seen": {
     "https://zhuanlan.zhihu.com/p/2104578991680131880": {
       "signature": "e55162e5521241410ffaaa9f84e8f68cd228f13a",
@@ -188,9 +188,19 @@
       "processedAt": "2026-11-29T08:47:47.139Z"
     },
     "https://www.gamersky.com/news/202611/2255344.shtml": {
-      "signature": "28353a277b520f453259013d7c30dc2212109493",
+      "signature": "3f903f2c681b8755d8d93188691233cbed312db2",
       "status": "ignored",
-      "processedAt": "2026-11-29T08:47:47.139Z"
+      "processedAt": "2026-11-30T09:52:38.697Z"
+    },
+    "https://www.iwafu.com/cn/events/1175577": {
+      "signature": "0f95e1f763e38ca6781a570bc1781ffbe86f43cc",
+      "status": "ignored",
+      "processedAt": "2026-11-30T09:52:38.697Z"
+    },
+    "https://www.3dmgame.com/news/202611/3961431.html": {
+      "signature": "47f23c1b374c8fe7b8e5d5138c6763b378e705cd",
+      "status": "ignored",
+      "processedAt": "2026-11-30T09:52:38.697Z"
     }
   },
   "pending": [],
@@ -304,7 +314,17 @@
       "errors": 0,
       "searchCredits": 6,
       "scrapeCredits": 5
+    },
+    {
+      "at": "2026-11-30T09:52:38.697Z",
+      "results": 30,
+      "candidates": 3,
+      "processed": 3,
+      "imported": 0,
+      "errors": 0,
+      "searchCredits": 6,
+      "scrapeCredits": 3
     }
   ],
-  "totalEstimatedCredits": 116
+  "totalEstimatedCredits": 125
 }
