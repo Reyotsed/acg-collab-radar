@@ -1,6 +1,6 @@
 {
   "source": "web-discovery",
-  "lastSearchedAt": "2026-11-30T09:52:38.697Z",
+  "lastSearchedAt": "2026-12-02T11:49:05.409Z",
   "seen": {
     "https://zhuanlan.zhihu.com/p/2104578991680131880": {
       "signature": "e55162e5521241410ffaaa9f84e8f68cd228f13a",
@@ -198,9 +198,29 @@
       "processedAt": "2026-11-30T09:52:38.697Z"
     },
     "https://www.3dmgame.com/news/202611/3961431.html": {
-      "signature": "47f23c1b374c8fe7b8e5d5138c6763b378e705cd",
+      "signature": "97b8cf60c4b0a8dcba934b1c60fe3818d3d600ee",
       "status": "ignored",
-      "processedAt": "2026-11-30T09:52:38.697Z"
+      "processedAt": "2026-12-02T11:49:05.409Z"
+    },
+    "https://kuku.baidu.com/landing/tscp_doc/dc9f3d54034dbaafc1724f577ac60b81": {
+      "signature": "a838ecaf3bd0f319a511e02fedec9567a9551d59",
+      "status": "ignored",
+      "processedAt": "2026-12-02T11:49:05.409Z"
+    },
+    "https://www.facebook.com/sptoday1/posts/%E9%BA%A6%E5%BD%93%E5%8A%B3happy-meal-%E6%8E%A8%E5%87%BApok%C3%A9mon-%E8%81%94%E5%90%8D%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%E9%BA%A6%E5%BD%93%E5%8A%B3%E5%8D%B3%E5%B0%86%E6%8E%A8%E5%87%BAhappy-meal-%E6%9C%80%E6%96%B0%E7%8E%A9%E5%85%B7%E6%98%AF%E8%B6%85%E5%8F%AF%E7%88%B1%E7%9A%84pok%C3%A9mon%E8%81%94%E5%90%8D%E6%AC%BE%E5%93%A6%E4%B8%80%E5%85%B1%E6%9C%8915%E4%B8%AA%E6%AC%BE%E5%BC%8F%E8%80%8C%E4%B8%94%E6%AF%8F%E6%AC%BE/1744673087606838": {
+      "signature": "a6c7c6df721017082a335da5c0f3d2ba9cd3081f",
+      "status": "ignored",
+      "processedAt": "2026-12-02T11:49:05.409Z"
+    },
+    "https://www.bilibili.com/video/BV1DM1hzTEkf?spm_id_from=333.788.recommend_more_video.6": {
+      "signature": "674a96309b298b46ac57183d6ee8bc27dab39808",
+      "status": "ignored",
+      "processedAt": "2026-12-02T11:49:05.409Z"
+    },
+    "https://post.m.smzdm.com/p/az877z7p": {
+      "signature": "53cdb5cb6a1313673a19d34657911f4bcc81e361",
+      "status": "ignored",
+      "processedAt": "2026-12-02T11:49:05.409Z"
     }
   },
   "pending": [],
@@ -324,7 +344,17 @@
       "errors": 0,
       "searchCredits": 6,
       "scrapeCredits": 3
+    },
+    {
+      "at": "2026-12-02T11:49:05.409Z",
+      "results": 20,
+      "candidates": 5,
+      "processed": 5,
+      "imported": 0,
+      "errors": 0,
+      "searchCredits": 6,
+      "scrapeCredits": 5
     }
   ],
-  "totalEstimatedCredits": 125
+  "totalEstimatedCredits": 136
 }
