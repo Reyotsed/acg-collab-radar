@@ -2427,6 +2427,12 @@
       "contentHash": "04de85108ab3e7eefd16f0062f4bcda80dc64bf6",
       "processedAt": "2026-12-02T11:48:42.260Z",
       "reason": "标题未命中候选词"
+    },
+    "167623": {
+      "status": "ignored",
+      "contentHash": "3eca1241e401b9e449ab0b800884ac2e8a89b8d9",
+      "processedAt": "2026-12-03T15:53:30.638Z",
+      "reason": "标题未命中候选词"
     }
   }
 }

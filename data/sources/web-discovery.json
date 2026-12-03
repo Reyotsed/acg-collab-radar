@@ -1,6 +1,6 @@
 {
   "source": "web-discovery",
-  "lastSearchedAt": "2026-12-02T11:49:05.409Z",
+  "lastSearchedAt": "2026-12-03T15:53:43.676Z",
   "seen": {
     "https://zhuanlan.zhihu.com/p/2104578991680131880": {
       "signature": "e55162e5521241410ffaaa9f84e8f68cd228f13a",
@@ -203,9 +203,9 @@
       "processedAt": "2026-12-02T11:49:05.409Z"
     },
     "https://kuku.baidu.com/landing/tscp_doc/dc9f3d54034dbaafc1724f577ac60b81": {
-      "signature": "a838ecaf3bd0f319a511e02fedec9567a9551d59",
+      "signature": "f137411f6328bd0ed604ca23d0e049ab9030d81a",
       "status": "ignored",
-      "processedAt": "2026-12-02T11:49:05.409Z"
+      "processedAt": "2026-12-03T15:53:43.676Z"
     },
     "https://www.facebook.com/sptoday1/posts/%E9%BA%A6%E5%BD%93%E5%8A%B3happy-meal-%E6%8E%A8%E5%87%BApok%C3%A9mon-%E8%81%94%E5%90%8D%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%E9%BA%A6%E5%BD%93%E5%8A%B3%E5%8D%B3%E5%B0%86%E6%8E%A8%E5%87%BAhappy-meal-%E6%9C%80%E6%96%B0%E7%8E%A9%E5%85%B7%E6%98%AF%E8%B6%85%E5%8F%AF%E7%88%B1%E7%9A%84pok%C3%A9mon%E8%81%94%E5%90%8D%E6%AC%BE%E5%93%A6%E4%B8%80%E5%85%B1%E6%9C%8915%E4%B8%AA%E6%AC%BE%E5%BC%8F%E8%80%8C%E4%B8%94%E6%AF%8F%E6%AC%BE/1744673087606838": {
       "signature": "a6c7c6df721017082a335da5c0f3d2ba9cd3081f",
@@ -221,9 +221,33 @@
       "signature": "53cdb5cb6a1313673a19d34657911f4bcc81e361",
       "status": "ignored",
       "processedAt": "2026-12-02T11:49:05.409Z"
+    },
+    "https://kuku.baidu.com/landing/tscp_doc/6fc83c21d559b422efda6ab411f16fca": {
+      "signature": "d2412341331b00bf0925eddad0172668c8b38689",
+      "status": "ignored",
+      "processedAt": "2026-12-03T15:53:43.676Z"
+    },
+    "https://www.tiktok.com/@chihuo.my/video/7714729562608766229": {
+      "signature": "4ca2a5ab410c47ba3aab8c035f0b95317c5b78fd",
+      "status": "ignored",
+      "processedAt": "2026-12-03T15:53:43.676Z"
+    },
+    "https://post.m.smzdm.com/p/am9m7nx4": {
+      "signature": "2ad50c869a836681aa34e4c5559289301411f486",
+      "status": "ignored",
+      "processedAt": "2026-12-03T15:53:43.676Z"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "url": "https://www.reddit.com/r/WutheringWaves/comments/1y9s5sf/wuthering_waves_x_pizza_hut_collab_animation?tl=zh-hans",
+      "title": "《呼啸山庄》x必胜客联动动画: r/WutheringWaves",
+      "description": "",
+      "signature": "986d5be9648d8800bb9d7fa734b53dbf8c1d4ac7",
+      "ipId": "wuthering-waves",
+      "ipName": "鸣潮"
+    }
+  ],
   "history": [
     {
       "at": "2026-11-19T08:49:08.813Z",
@@ -354,7 +378,17 @@
       "errors": 0,
       "searchCredits": 6,
       "scrapeCredits": 5
+    },
+    {
+      "at": "2026-12-03T15:53:43.676Z",
+      "results": 30,
+      "candidates": 5,
+      "processed": 5,
+      "imported": 0,
+      "errors": 1,
+      "searchCredits": 6,
+      "scrapeCredits": 5
     }
   ],
-  "totalEstimatedCredits": 136
+  "totalEstimatedCredits": 147
 }
