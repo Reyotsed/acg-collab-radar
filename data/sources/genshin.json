@@ -2433,6 +2433,42 @@
       "contentHash": "3eca1241e401b9e449ab0b800884ac2e8a89b8d9",
       "processedAt": "2026-12-03T15:53:30.638Z",
       "reason": "标题未命中候选词"
+    },
+    "167643": {
+      "status": "done",
+      "contentHash": "dde3ab76b23c8f95877a127954fa15eba9aae07e",
+      "collaborationId": "imported-b9f4dac11d0a",
+      "processedAt": "2026-12-04T13:33:30.603Z"
+    },
+    "167644": {
+      "status": "ignored",
+      "contentHash": "a31c288a47f44e42fd028116cab8f91c3971f79d",
+      "processedAt": "2026-12-04T13:33:20.238Z",
+      "reason": "标题未命中候选词"
+    },
+    "167647": {
+      "status": "ignored",
+      "contentHash": "92211b23726d067556cd5eaf7e2b8b781c21afb6",
+      "processedAt": "2026-12-04T13:33:20.236Z",
+      "reason": "标题未命中候选词"
+    },
+    "167648": {
+      "status": "ignored",
+      "contentHash": "9177b87a06f825f7722236bae2668d029e232fa5",
+      "processedAt": "2026-12-04T13:33:20.233Z",
+      "reason": "标题未命中候选词"
+    },
+    "167649": {
+      "status": "ignored",
+      "contentHash": "66e7abf340e3ec2d030d5c6b1b6d3becdf0c7882",
+      "processedAt": "2026-12-04T13:33:20.230Z",
+      "reason": "标题未命中候选词"
+    },
+    "167657": {
+      "status": "ignored",
+      "contentHash": "43f62d02c64e6d4186175db1138646bebcf3c5fb",
+      "processedAt": "2026-12-04T13:33:20.234Z",
+      "reason": "标题未命中候选词"
     }
   }
 }

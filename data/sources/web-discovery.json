@@ -1,6 +1,6 @@
 {
   "source": "web-discovery",
-  "lastSearchedAt": "2026-12-03T15:53:43.676Z",
+  "lastSearchedAt": "2026-12-04T13:33:52.689Z",
   "seen": {
     "https://zhuanlan.zhihu.com/p/2104578991680131880": {
       "signature": "e55162e5521241410ffaaa9f84e8f68cd228f13a",
@@ -223,9 +223,9 @@
       "processedAt": "2026-12-02T11:49:05.409Z"
     },
     "https://kuku.baidu.com/landing/tscp_doc/6fc83c21d559b422efda6ab411f16fca": {
-      "signature": "d2412341331b00bf0925eddad0172668c8b38689",
+      "signature": "2da99e5b67986b2b611ded895d1d32ba3870f59e",
       "status": "ignored",
-      "processedAt": "2026-12-03T15:53:43.676Z"
+      "processedAt": "2026-12-04T13:33:52.689Z"
     },
     "https://www.tiktok.com/@chihuo.my/video/7714729562608766229": {
       "signature": "4ca2a5ab410c47ba3aab8c035f0b95317c5b78fd",
@@ -233,9 +233,19 @@
       "processedAt": "2026-12-03T15:53:43.676Z"
     },
     "https://post.m.smzdm.com/p/am9m7nx4": {
-      "signature": "2ad50c869a836681aa34e4c5559289301411f486",
+      "signature": "1a46fbe4ab24626146c1c00e8cf3bc3e491ff731",
       "status": "ignored",
-      "processedAt": "2026-12-03T15:53:43.676Z"
+      "processedAt": "2026-12-04T13:33:52.689Z"
+    },
+    "https://www.36kr.com/p/4097253606081793": {
+      "signature": "05f16ba5c0b34495e6093a1b4b5faefffdf30893",
+      "status": "ignored",
+      "processedAt": "2026-12-04T13:33:52.689Z"
+    },
+    "https://kuku.baidu.com/landing/tscp_doc/cc65ae6e582ee625d7994236f3f36eeb": {
+      "signature": "04b24f86160814402dc315cd6aafe63b4bc4965b",
+      "status": "ignored",
+      "processedAt": "2026-12-04T13:33:52.689Z"
     }
   },
   "pending": [
@@ -244,6 +254,38 @@
       "title": "《呼啸山庄》x必胜客联动动画: r/WutheringWaves",
       "description": "",
       "signature": "986d5be9648d8800bb9d7fa734b53dbf8c1d4ac7",
+      "ipId": "wuthering-waves",
+      "ipName": "鸣潮"
+    },
+    {
+      "url": "https://www.facebook.com/groups/677853675692103/posts/4462836347193798",
+      "title": "唯独皮卡车不能没！ 呀……是皮卡丘啦！😓😂 🍟 麦当劳Pokémon 联名活动 ...",
+      "description": "⚡ 这个12月，准备好去麦当劳收服宝可梦了吗？ Pokémon迷注意啦！麦当劳Pokémon联名Happy Meal，确定12月登陆马来西亚！ 这次收藏阵容真的不少！ 15款宝可梦 ...",
+      "signature": "86d52aecb30121a51bc4167a07e6eb0cc01badfb",
+      "ipId": "pokemon",
+      "ipName": "宝可梦"
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5371290571769157.html",
+      "title": "初音未来手里拿着奶茶，这杯联名12 月4 日全国开售|沪上阿姨",
+      "description": "沪上阿姨宣布与初音未来开启联动，活动将于12 月4 日起在全国上线。宣传海报展示了初音未来手持饮品的形象，配文提及“拿葱的那个”相关梗。",
+      "signature": "173a179d33c4c876ad4a902a624adcd2a3b513cc",
+      "ipId": "hatsune-miku",
+      "ipName": "初音未来"
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5371266066288779.html",
+      "title": "海绵宝宝- 周一的咖啡杯里藏着玩具，快消联名日报来了",
+      "description": "2026 年11 月30 日快消与二次元联名资讯汇总，涵盖瑞幸、雀巢、蜜雪冰城、罗森等品牌与海绵宝宝、仙逆、盗墓笔记、永劫无间等IP 的合作详情，包括产品规格、价格、发售 ...",
+      "signature": "6c02037c760ad240938795834bf632cc8552a92a",
+      "ipId": "renegade-immortal",
+      "ipName": "仙逆"
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5370189340480742.html",
+      "title": "鸣潮联动必胜客倒计时，这披萨闻起来比游戏更香",
+      "description": "日本必胜客与游戏《鸣潮》的联动活动即将上线，目前距离活动开始还有3 天。宣传贺图展示了两名女性角色与披萨互动的场景，其中一人正在食用披萨，另一人手持食物比出 ...",
+      "signature": "a274adbb513207d856de676545e7122748e351d0",
       "ipId": "wuthering-waves",
       "ipName": "鸣潮"
     }
@@ -388,7 +430,17 @@
       "errors": 1,
       "searchCredits": 6,
       "scrapeCredits": 5
+    },
+    {
+      "at": "2026-12-04T13:33:52.689Z",
+      "results": 30,
+      "candidates": 9,
+      "processed": 5,
+      "imported": 0,
+      "errors": 1,
+      "searchCredits": 6,
+      "scrapeCredits": 5
     }
   ],
-  "totalEstimatedCredits": 147
+  "totalEstimatedCredits": 158
 }

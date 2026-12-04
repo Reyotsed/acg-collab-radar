@@ -1,40 +1,5 @@
 [
   {
-    "id": "imported-d51ed23a1442",
-    "ipIds": [
-      "genshin"
-    ],
-    "title": "「至冬特派，冰爽随行」原神 × 美团丨大众点评 联名活动正式开启",
-    "brand": "美团 / 大众点评",
-    "brandShort": "美",
-    "category": "food",
-    "region": "中国大陆",
-    "location": "深圳、北京、上海、重庆、杭州、广州、成都（含多点位，详见海报）",
-    "startDate": "2026-08-16",
-    "endDate": "2026-09-10",
-    "announcedAt": "2026-08-16",
-    "updatedAt": "2026-08-16",
-    "summary": "原神与美团、大众点评开展「至冬特派，冰爽随行」联名活动，包含美团快闪预约、大众点评打卡、美团原神专属会场、线下快闪与美食团购等阶段。8月16日起开启快闪预约；8月19日起开启大众点评打卡；8月21日起开启美团专属会场及会员积分活动。线下深圳快闪为8月21日至8月27日，大众点评上海、成都线下快闪打卡为8月22日至8月30日，美团会场活动至9月10日。活动含联名周边、免费冰淇淋等权益。",
-    "tags": [
-      "原神",
-      "美团",
-      "大众点评",
-      "联名活动",
-      "线下快闪",
-      "美食团购",
-      "联名周边"
-    ],
-    "sources": [
-      {
-        "title": "「至冬特派，冰爽随行」原神 × 美团丨大众点评 联名活动正式开启",
-        "source": "原神官网",
-        "url": "https://ys.mihoyo.com/main/news/detail/165750",
-        "publishedAt": "2026-08-16",
-        "tier": "official"
-      }
-    ]
-  },
-  {
     "id": "imported-874cc3aab472",
     "ipIds": [
       "zzz"
@@ -1312,6 +1277,87 @@
         "source": "www.163.com",
         "url": "https://www.163.com/dy/article/LCO7B9FI0526D8LR.html",
         "publishedAt": "2026-11-27",
+        "tier": "media"
+      }
+    ]
+  },
+  {
+    "id": "imported-b9f4dac11d0a",
+    "ipIds": [
+      "genshin"
+    ],
+    "title": "瑞幸咖啡 × 原神 全新联动12月14日正式上线",
+    "brand": "瑞幸咖啡",
+    "brandShort": "瑞",
+    "category": "coffee",
+    "region": "中国大陆",
+    "location": "未公布",
+    "startDate": "2026-12-14",
+    "endDate": null,
+    "announcedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "summary": "瑞幸咖啡与《原神》全新联动将于2026年12月14日正式上线，海报以“冬日特别茶会”为主题。公告未公布活动结束日期及具体规则。",
+    "tags": [
+      "瑞幸咖啡",
+      "原神",
+      "咖啡",
+      "茶会",
+      "联动"
+    ],
+    "sources": [
+      {
+        "title": "瑞幸咖啡 × 原神 全新联动12月14日正式上线",
+        "source": "原神官网",
+        "url": "https://ys.mihoyo.com/main/news/detail/167643",
+        "publishedAt": "2026-12-04",
+        "tier": "official"
+      }
+    ]
+  },
+  {
+    "id": "imported-7459c4fd74a8",
+    "ipIds": [
+      "pokemon"
+    ],
+    "title": "芝星萌友",
+    "brand": "Starbucks",
+    "brandShort": "S",
+    "category": "coffee",
+    "region": "中国大陆",
+    "location": "中国大陆全国；18城128家宝可梦主题门店（上海旗舰店自2026-11-28）",
+    "startDate": "2026-12-01",
+    "endDate": null,
+    "announcedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "summary": "星巴克中国与宝可梦的“芝星萌友”咖啡联动于2026-12-01起在全国范围展开，围绕芝士系列饮品推出联动饮品、布丁、杯套抽选、饮品用具、服饰、会员礼及¥78金属星礼卡等；全国18城设有128家宝可梦主题门店，上海皮卡丘主题旗舰店自2026-11-28开始；宝可梦磁吸日历套装自2026-12-08起推出。活动结束日期未明确公布。",
+    "tags": [
+      "宝可梦",
+      "星巴克",
+      "咖啡",
+      "联动",
+      "主题门店",
+      "周边"
+    ],
+    "sources": [
+      {
+        "title": "Pokémon Brings Back Kanto Starters With 9 New Releases Out Today",
+        "source": "www.cbr.com",
+        "url": "https://www.cbr.com/pokemon-brings-back-kanto-starters-9-new-china-releases/",
+        "publishedAt": "2026-12-01",
+        "tier": "media"
+      },
+      {
+        "title": "ChineseFoodWiki：Starbucks × Pokémon / 宝可梦 (\"芝星萌友\")",
+        "source": "Chinese Food Wiki",
+        "url": "https://www.chinesefoodwiki.org/index.php?title=Drink_IP_Collab_Timeline&oldid=3178#collab-06b207f7140c",
+        "publishedAt": "2026-12-04",
+        "tier": "media"
+      },
+      {
+        "title": "Green Island",
+        "source": "Green Island",
+        "url": "https://greenisland.world/share/report/2026-12-03?lang=en",
+        "publishedAt": "2026-12-04",
         "tier": "media"
       }
     ]
