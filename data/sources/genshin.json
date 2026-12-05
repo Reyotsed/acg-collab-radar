@@ -2434,6 +2434,12 @@
       "processedAt": "2026-12-03T15:53:30.638Z",
       "reason": "标题未命中候选词"
     },
+    "167641": {
+      "status": "ignored",
+      "contentHash": "b7f6e48cc032463337665f69fd35ad75021b4d6d",
+      "processedAt": "2026-12-05T09:04:36.078Z",
+      "reason": "标题未命中候选词"
+    },
     "167643": {
       "status": "done",
       "contentHash": "dde3ab76b23c8f95877a127954fa15eba9aae07e",
@@ -2468,6 +2474,12 @@
       "status": "ignored",
       "contentHash": "43f62d02c64e6d4186175db1138646bebcf3c5fb",
       "processedAt": "2026-12-04T13:33:20.234Z",
+      "reason": "标题未命中候选词"
+    },
+    "167667": {
+      "status": "ignored",
+      "contentHash": "ac1ca1c828f09704206d814628a0e4a8df2783de",
+      "processedAt": "2026-12-05T09:04:36.076Z",
       "reason": "标题未命中候选词"
     }
   }
