@@ -1,6 +1,6 @@
 {
   "source": "web-discovery",
-  "lastSearchedAt": "2026-12-04T13:33:52.689Z",
+  "lastSearchedAt": "2026-12-05T21:17:38.629Z",
   "seen": {
     "https://zhuanlan.zhihu.com/p/2104578991680131880": {
       "signature": "e55162e5521241410ffaaa9f84e8f68cd228f13a",
@@ -246,6 +246,26 @@
       "signature": "04b24f86160814402dc315cd6aafe63b4bc4965b",
       "status": "ignored",
       "processedAt": "2026-12-04T13:33:52.689Z"
+    },
+    "https://www.facebook.com/groups/677853675692103/posts/4462836347193798": {
+      "signature": "86d52aecb30121a51bc4167a07e6eb0cc01badfb",
+      "status": "ignored",
+      "processedAt": "2026-12-05T21:17:38.629Z"
+    },
+    "https://www.sina.cn/news/detail/5371290571769157.html": {
+      "signature": "173a179d33c4c876ad4a902a624adcd2a3b513cc",
+      "status": "ignored",
+      "processedAt": "2026-12-05T21:17:38.629Z"
+    },
+    "https://www.sina.cn/news/detail/5371266066288779.html": {
+      "signature": "79ac71dd381fffcd461d8c3ea64b4104cf8e553b",
+      "status": "ignored",
+      "processedAt": "2026-12-05T21:17:38.629Z"
+    },
+    "https://www.sina.cn/news/detail/5370189340480742.html": {
+      "signature": "a274adbb513207d856de676545e7122748e351d0",
+      "status": "ignored",
+      "processedAt": "2026-12-05T21:17:38.629Z"
     }
   },
   "pending": [
@@ -258,34 +278,26 @@
       "ipName": "鸣潮"
     },
     {
-      "url": "https://www.facebook.com/groups/677853675692103/posts/4462836347193798",
-      "title": "唯独皮卡车不能没！ 呀……是皮卡丘啦！😓😂 🍟 麦当劳Pokémon 联名活动 ...",
-      "description": "⚡ 这个12月，准备好去麦当劳收服宝可梦了吗？ Pokémon迷注意啦！麦当劳Pokémon联名Happy Meal，确定12月登陆马来西亚！ 这次收藏阵容真的不少！ 15款宝可梦 ...",
-      "signature": "86d52aecb30121a51bc4167a07e6eb0cc01badfb",
-      "ipId": "pokemon",
-      "ipName": "宝可梦"
+      "url": "https://kuku.baidu.com/landing/tscp_doc/6fc83c21d559b422efda6ab411f16fca",
+      "title": "鲜奶茶喵喵和鬼灭之刃有什么关系？一文理清所有可能",
+      "description": "## 动漫IP与奶茶联名及二创的流行背景这类组合词能自然出现，和近几年动漫IP频繁跨界餐饮的大环境有关。 《鬼灭之刃》在中国大陆的餐饮向联名已有多次。",
+      "signature": "d2412341331b00bf0925eddad0172668c8b38689",
+      "ipId": "demon-slayer",
+      "ipName": "鬼灭之刃"
     },
     {
-      "url": "https://www.sina.cn/news/detail/5371290571769157.html",
-      "title": "初音未来手里拿着奶茶，这杯联名12 月4 日全国开售|沪上阿姨",
-      "description": "沪上阿姨宣布与初音未来开启联动，活动将于12 月4 日起在全国上线。宣传海报展示了初音未来手持饮品的形象，配文提及“拿葱的那个”相关梗。",
-      "signature": "173a179d33c4c876ad4a902a624adcd2a3b513cc",
-      "ipId": "hatsune-miku",
-      "ipName": "初音未来"
+      "url": "https://kuku.baidu.com/landing/tscp_doc/cc65ae6e582ee625d7994236f3f36eeb",
+      "title": "KFC有射击游戏吗？盘点肯德基主题射击游戏及获取方式",
+      "description": "KFC（肯德基）并没有推出官方专门的射击游戏，但围绕这个品牌，确实存在多款主题射击游戏和联名射击内容，涵盖恶搞网页游戏、热门手游联名枪械、像素飞行射击等不同类型。 玩家既可以在网页平台免费体验《暴射肯德基》系列、《超级肯德基空战》等趣味作品，也能在《穿越火线-枪战王者》《三角洲行动》等主流射击游戏中找到KFC联名元素。\n\n## 详细解析：KFC相关射击游戏盘点\n### 《超级肯德基空战》：像素飞行射击\n游戏包含故事模式、遭遇战、抢旗模式等五种玩法，操作上使用方向键控制飞行轨迹，配备机枪、导弹及炸弹。\n\n### 《麦叔肯爷的阴谋》：7k7k平台射击小游戏\n作为一款Flash时代的网页小游戏，它承载了不少玩家的童年回忆。\n\n## 注意事项与常见问题\n- **联名活动时效性**：联名枪械和游戏内活动通常限时开放。例如《三角洲行动》于2025年5月8日起推出联动套餐，购买可得干员挂件（共4款随机发放）和联动游戏礼包兑换码；《无畏契约手游》联动同样需要购买套餐获取限定福利；《PUBG Mobile》的KFC联名活动也曾限定在10月2日到11月6日期间。想参与类似活动，务必关注游戏官方公告。",
+      "signature": "1d815e5e748bd58b2357f914aae19e02fdd4448c",
+      "ipId": "delta-force",
+      "ipName": "三角洲行动"
     },
     {
-      "url": "https://www.sina.cn/news/detail/5371266066288779.html",
-      "title": "海绵宝宝- 周一的咖啡杯里藏着玩具，快消联名日报来了",
-      "description": "2026 年11 月30 日快消与二次元联名资讯汇总，涵盖瑞幸、雀巢、蜜雪冰城、罗森等品牌与海绵宝宝、仙逆、盗墓笔记、永劫无间等IP 的合作详情，包括产品规格、价格、发售 ...",
-      "signature": "6c02037c760ad240938795834bf632cc8552a92a",
-      "ipId": "renegade-immortal",
-      "ipName": "仙逆"
-    },
-    {
-      "url": "https://www.sina.cn/news/detail/5370189340480742.html",
-      "title": "鸣潮联动必胜客倒计时，这披萨闻起来比游戏更香",
-      "description": "日本必胜客与游戏《鸣潮》的联动活动即将上线，目前距离活动开始还有3 天。宣传贺图展示了两名女性角色与披萨互动的场景，其中一人正在食用披萨，另一人手持食物比出 ...",
-      "signature": "a274adbb513207d856de676545e7122748e351d0",
+      "url": "https://www.facebook.com/pan.yao.hua.2025/videos/%E5%8D%83%E5%8F%A3%E5%85%B3%E4%BD%A0%E5%89%9B%E5%89%9B%E5%81%B7%E5%90%83%E4%BA%86%E5%B0%8D%E5%90%A7-%E9%B8%A3%E6%BD%AE-%E6%97%A5%E6%9C%AC%E5%BF%85%E8%83%9C%E5%AE%A2%E8%81%94%E5%8A%A8%E7%BA%AA%E5%BF%B5-%E5%97%B6%E5%93%A9%E5%97%B6%E5%93%A9/1856217622369363",
+      "title": "千口关你剛剛偷吃了對吧？ 【鸣潮日本必胜客联动纪念",
+      "description": "The video is a promotional animation for the game 'Wuthering Waves' (鸣潮) Japan Pizza Hut collaboration, hosted on Bilibili. It opens with an illustrated ...",
+      "signature": "3a3ca40b1c5ae9b40bfcbdfdd51737f7521b69db",
       "ipId": "wuthering-waves",
       "ipName": "鸣潮"
     }
@@ -440,7 +452,17 @@
       "errors": 1,
       "searchCredits": 6,
       "scrapeCredits": 5
+    },
+    {
+      "at": "2026-12-05T21:17:38.629Z",
+      "results": 20,
+      "candidates": 8,
+      "processed": 5,
+      "imported": 0,
+      "errors": 1,
+      "searchCredits": 6,
+      "scrapeCredits": 5
     }
   ],
-  "totalEstimatedCredits": 158
+  "totalEstimatedCredits": 169
 }
