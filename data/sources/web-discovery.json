@@ -1,6 +1,6 @@
 {
   "source": "web-discovery",
-  "lastSearchedAt": "2026-12-05T21:17:38.629Z",
+  "lastSearchedAt": "2026-12-06T21:17:38.309Z",
   "seen": {
     "https://zhuanlan.zhihu.com/p/2104578991680131880": {
       "signature": "e55162e5521241410ffaaa9f84e8f68cd228f13a",
@@ -223,9 +223,9 @@
       "processedAt": "2026-12-02T11:49:05.409Z"
     },
     "https://kuku.baidu.com/landing/tscp_doc/6fc83c21d559b422efda6ab411f16fca": {
-      "signature": "2da99e5b67986b2b611ded895d1d32ba3870f59e",
+      "signature": "d2412341331b00bf0925eddad0172668c8b38689",
       "status": "ignored",
-      "processedAt": "2026-12-04T13:33:52.689Z"
+      "processedAt": "2026-12-06T21:17:38.309Z"
     },
     "https://www.tiktok.com/@chihuo.my/video/7714729562608766229": {
       "signature": "4ca2a5ab410c47ba3aab8c035f0b95317c5b78fd",
@@ -243,9 +243,9 @@
       "processedAt": "2026-12-04T13:33:52.689Z"
     },
     "https://kuku.baidu.com/landing/tscp_doc/cc65ae6e582ee625d7994236f3f36eeb": {
-      "signature": "04b24f86160814402dc315cd6aafe63b4bc4965b",
+      "signature": "1d815e5e748bd58b2357f914aae19e02fdd4448c",
       "status": "ignored",
-      "processedAt": "2026-12-04T13:33:52.689Z"
+      "processedAt": "2026-12-06T21:17:38.309Z"
     },
     "https://www.facebook.com/groups/677853675692103/posts/4462836347193798": {
       "signature": "86d52aecb30121a51bc4167a07e6eb0cc01badfb",
@@ -266,6 +266,16 @@
       "signature": "a274adbb513207d856de676545e7122748e351d0",
       "status": "ignored",
       "processedAt": "2026-12-05T21:17:38.629Z"
+    },
+    "https://www.facebook.com/pan.yao.hua.2025/videos/%E5%8D%83%E5%8F%A3%E5%85%B3%E4%BD%A0%E5%89%9B%E5%89%9B%E5%81%B7%E5%90%83%E4%BA%86%E5%B0%8D%E5%90%A7-%E9%B8%A3%E6%BD%AE-%E6%97%A5%E6%9C%AC%E5%BF%85%E8%83%9C%E5%AE%A2%E8%81%94%E5%8A%A8%E7%BA%AA%E5%BF%B5-%E5%97%B6%E5%93%A9%E5%97%B6%E5%93%A9/1856217622369363": {
+      "signature": "3a3ca40b1c5ae9b40bfcbdfdd51737f7521b69db",
+      "status": "ignored",
+      "processedAt": "2026-12-06T21:17:38.309Z"
+    },
+    "https://m.36kr.com/p/4097253606081793": {
+      "signature": "28ec06f8e79dfe6c3c5c15bd70289d871661853f",
+      "status": "ignored",
+      "processedAt": "2026-12-06T21:17:38.309Z"
     }
   },
   "pending": [
@@ -278,28 +288,36 @@
       "ipName": "鸣潮"
     },
     {
-      "url": "https://kuku.baidu.com/landing/tscp_doc/6fc83c21d559b422efda6ab411f16fca",
-      "title": "鲜奶茶喵喵和鬼灭之刃有什么关系？一文理清所有可能",
-      "description": "## 动漫IP与奶茶联名及二创的流行背景这类组合词能自然出现，和近几年动漫IP频繁跨界餐饮的大环境有关。 《鬼灭之刃》在中国大陆的餐饮向联名已有多次。",
-      "signature": "d2412341331b00bf0925eddad0172668c8b38689",
-      "ipId": "demon-slayer",
-      "ipName": "鬼灭之刃"
+      "url": "https://finance.eastmoney.com/a/202612053948455614.html",
+      "title": "《原神》游戏新版本12月16日上线，将与瑞幸咖啡再次联动",
+      "description": "《原神》游戏新版本12月16日上线，将与瑞幸咖啡再次联动",
+      "signature": "6b7645228a7aa1ddab74000987f6bfffbbb5ec06",
+      "ipId": "genshin",
+      "ipName": "原神"
     },
     {
-      "url": "https://kuku.baidu.com/landing/tscp_doc/cc65ae6e582ee625d7994236f3f36eeb",
-      "title": "KFC有射击游戏吗？盘点肯德基主题射击游戏及获取方式",
-      "description": "KFC（肯德基）并没有推出官方专门的射击游戏，但围绕这个品牌，确实存在多款主题射击游戏和联名射击内容，涵盖恶搞网页游戏、热门手游联名枪械、像素飞行射击等不同类型。 玩家既可以在网页平台免费体验《暴射肯德基》系列、《超级肯德基空战》等趣味作品，也能在《穿越火线-枪战王者》《三角洲行动》等主流射击游戏中找到KFC联名元素。\n\n## 详细解析：KFC相关射击游戏盘点\n### 《超级肯德基空战》：像素飞行射击\n游戏包含故事模式、遭遇战、抢旗模式等五种玩法，操作上使用方向键控制飞行轨迹，配备机枪、导弹及炸弹。\n\n### 《麦叔肯爷的阴谋》：7k7k平台射击小游戏\n作为一款Flash时代的网页小游戏，它承载了不少玩家的童年回忆。\n\n## 注意事项与常见问题\n- **联名活动时效性**：联名枪械和游戏内活动通常限时开放。例如《三角洲行动》于2025年5月8日起推出联动套餐，购买可得干员挂件（共4款随机发放）和联动游戏礼包兑换码；《无畏契约手游》联动同样需要购买套餐获取限定福利；《PUBG Mobile》的KFC联名活动也曾限定在10月2日到11月6日期间。想参与类似活动，务必关注游戏官方公告。",
-      "signature": "1d815e5e748bd58b2357f914aae19e02fdd4448c",
-      "ipId": "delta-force",
-      "ipName": "三角洲行动"
+      "url": "https://www.mk.co.kr/cn/business/12225035",
+      "title": "“白种元也与视频博主、角色携手”……餐饮业的粉丝营销",
+      "description": "Mega MGC Coffee则与全球游戏《崩坏：星穹铁道》合作推出角色周边，并表示今年上半年通过IP联名活动带来的门店到访及购买次数约达300万次。 五九披萨与《宫》的联名海报。[ ...",
+      "signature": "2ac0e68b5d6f2449e1f947b25905d8e069a17c9c",
+      "ipId": "hsr",
+      "ipName": "崩坏：星穹铁道"
     },
     {
-      "url": "https://www.facebook.com/pan.yao.hua.2025/videos/%E5%8D%83%E5%8F%A3%E5%85%B3%E4%BD%A0%E5%89%9B%E5%89%9B%E5%81%B7%E5%90%83%E4%BA%86%E5%B0%8D%E5%90%A7-%E9%B8%A3%E6%BD%AE-%E6%97%A5%E6%9C%AC%E5%BF%85%E8%83%9C%E5%AE%A2%E8%81%94%E5%8A%A8%E7%BA%AA%E5%BF%B5-%E5%97%B6%E5%93%A9%E5%97%B6%E5%93%A9/1856217622369363",
-      "title": "千口关你剛剛偷吃了對吧？ 【鸣潮日本必胜客联动纪念",
-      "description": "The video is a promotional animation for the game 'Wuthering Waves' (鸣潮) Japan Pizza Hut collaboration, hosted on Bilibili. It opens with an illustrated ...",
-      "signature": "3a3ca40b1c5ae9b40bfcbdfdd51737f7521b69db",
-      "ipId": "wuthering-waves",
-      "ipName": "鸣潮"
+      "url": "https://www.sina.cn/news/detail/5364023357081950.html",
+      "title": "IP 方靠联名对冲不确定性的新逻辑|FamilyMart|日本麦当劳",
+      "description": "11 月9 日寿司郎在中国上线《JOJO 的奇妙冒险星尘远征军》联名餐品，库迪咖啡上线《火影忍者疾风传》联名，同日《原神》与日本麦当劳宣布联动。",
+      "signature": "8148b327520ab8a321e13360a563f2bc1eb1eb42",
+      "ipId": "naruto",
+      "ipName": "火影忍者"
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5370902445031873.html",
+      "title": "快消联名日报：初音肯德基宝可梦，12 月4 日三条IP 同日上线",
+      "description": "2026 年11 月29 日快消品牌与二次元IP 联名资讯汇总，涵盖沪上阿姨×初音未来、肯德基×樱桃小丸子、星巴克×宝可梦三条核心官宣，明确预售时间、产品套餐及周边配置， ...",
+      "signature": "e1ce266634e883660ea1b5779bf9e59c6bae809c",
+      "ipId": "hatsune-miku",
+      "ipName": "初音未来"
     }
   ],
   "history": [
@@ -462,7 +480,17 @@
       "errors": 1,
       "searchCredits": 6,
       "scrapeCredits": 5
+    },
+    {
+      "at": "2026-12-06T21:17:38.309Z",
+      "results": 26,
+      "candidates": 9,
+      "processed": 5,
+      "imported": 0,
+      "errors": 1,
+      "searchCredits": 6,
+      "scrapeCredits": 5
     }
   ],
-  "totalEstimatedCredits": 169
+  "totalEstimatedCredits": 180
 }
