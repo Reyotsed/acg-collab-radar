@@ -2487,6 +2487,12 @@
       "contentHash": "49095ac8f132af67b3eb2cad5416312bd305173b",
       "processedAt": "2026-12-05T21:17:31.341Z",
       "reason": "标题未命中候选词"
+    },
+    "167669": {
+      "status": "ignored",
+      "contentHash": "0e109b39816f18b7dc0cd781c898c5210da4a65e",
+      "processedAt": "2026-12-06T08:52:58.328Z",
+      "reason": "标题未命中候选词"
     }
   }
 }
