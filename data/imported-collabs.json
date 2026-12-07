@@ -1361,5 +1361,44 @@
         "tier": "media"
       }
     ]
+  },
+  {
+    "id": "imported-e17308ac4986",
+    "ipIds": [
+      "shining-nikki"
+    ],
+    "title": "「以闪亮之名 × 爷爷不泡茶」联动即将开启",
+    "brand": "爷爷不泡茶",
+    "brandShort": "爷",
+    "category": "tea",
+    "region": "中国大陆",
+    "location": "未公布",
+    "startDate": "2026-12-04",
+    "endDate": null,
+    "announcedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "summary": "《以闪亮之名》与茶饮品牌爷爷不泡茶联动，主题为“闪亮由我，「莓」好登场”，公告称12月4日正式开启，更多联动情报待公布；饮品、周边、门店范围及结束时间未公开。",
+    "tags": [
+      "餐饮联动",
+      "茶饮",
+      "游戏联动",
+      "草莓主题"
+    ],
+    "sources": [
+      {
+        "title": "「以闪亮之名 × 爷爷不泡茶」联动即将开启 - 以闪亮之名综合讨论 - TapTap 以闪亮之名论坛",
+        "source": "www.taptap.cn",
+        "url": "https://www.taptap.cn/moment/875080021373354085",
+        "publishedAt": "2026-12-07",
+        "tier": "media"
+      },
+      {
+        "title": "ChineseFoodWiki：爷爷不泡茶 × Shining Nikki / 《以闪亮之名》 (“闪亮由我，「莓」好登场”)",
+        "source": "Chinese Food Wiki",
+        "url": "https://www.chinesefoodwiki.org/index.php?title=Drink_IP_Collab_Timeline&oldid=3180#collab-5d83c49f09bf",
+        "publishedAt": "2026-12-07",
+        "tier": "media"
+      }
+    ]
   }
 ]
