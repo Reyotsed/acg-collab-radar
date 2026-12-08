@@ -1,6 +1,6 @@
 {
   "source": "web-discovery",
-  "lastSearchedAt": "2026-12-06T21:17:38.309Z",
+  "lastSearchedAt": "2026-12-08T02:59:29.748Z",
   "seen": {
     "https://zhuanlan.zhihu.com/p/2104578991680131880": {
       "signature": "e55162e5521241410ffaaa9f84e8f68cd228f13a",
@@ -276,6 +276,21 @@
       "signature": "28ec06f8e79dfe6c3c5c15bd70289d871661853f",
       "status": "ignored",
       "processedAt": "2026-12-06T21:17:38.309Z"
+    },
+    "https://finance.eastmoney.com/a/202612053948455614.html": {
+      "signature": "6b7645228a7aa1ddab74000987f6bfffbbb5ec06",
+      "status": "ignored",
+      "processedAt": "2026-12-08T02:59:29.748Z"
+    },
+    "https://www.sina.cn/news/detail/5364023357081950.html": {
+      "signature": "8148b327520ab8a321e13360a563f2bc1eb1eb42",
+      "status": "ignored",
+      "processedAt": "2026-12-08T02:59:29.748Z"
+    },
+    "https://www.sina.cn/news/detail/5370902445031873.html": {
+      "signature": "e1ce266634e883660ea1b5779bf9e59c6bae809c",
+      "status": "ignored",
+      "processedAt": "2026-12-08T02:59:29.748Z"
     }
   },
   "pending": [
@@ -288,14 +303,6 @@
       "ipName": "鸣潮"
     },
     {
-      "url": "https://finance.eastmoney.com/a/202612053948455614.html",
-      "title": "《原神》游戏新版本12月16日上线，将与瑞幸咖啡再次联动",
-      "description": "《原神》游戏新版本12月16日上线，将与瑞幸咖啡再次联动",
-      "signature": "6b7645228a7aa1ddab74000987f6bfffbbb5ec06",
-      "ipId": "genshin",
-      "ipName": "原神"
-    },
-    {
       "url": "https://www.mk.co.kr/cn/business/12225035",
       "title": "“白种元也与视频博主、角色携手”……餐饮业的粉丝营销",
       "description": "Mega MGC Coffee则与全球游戏《崩坏：星穹铁道》合作推出角色周边，并表示今年上半年通过IP联名活动带来的门店到访及购买次数约达300万次。 五九披萨与《宫》的联名海报。[ ...",
@@ -304,20 +311,52 @@
       "ipName": "崩坏：星穹铁道"
     },
     {
-      "url": "https://www.sina.cn/news/detail/5364023357081950.html",
-      "title": "IP 方靠联名对冲不确定性的新逻辑|FamilyMart|日本麦当劳",
-      "description": "11 月9 日寿司郎在中国上线《JOJO 的奇妙冒险星尘远征军》联名餐品，库迪咖啡上线《火影忍者疾风传》联名，同日《原神》与日本麦当劳宣布联动。",
-      "signature": "8148b327520ab8a321e13360a563f2bc1eb1eb42",
-      "ipId": "naruto",
-      "ipName": "火影忍者"
+      "url": "https://kuku.baidu.com/landing/tscp_doc/6fc83c21d559b422efda6ab411f16fca",
+      "title": "鲜奶茶喵喵和鬼灭之刃有什么关系？一文理清所有可能",
+      "description": "“鲜奶茶喵喵”和《鬼灭之刃》之间，目前并不存在一款官方联名产品叫这个名字。 把这两个词拼在一起，更可能是粉丝二创昵称、奶茶品牌与动漫猫元素的混搭，或者是用户把几段记忆拼接后的模糊印象。\n\n## 动漫IP与奶茶联名及二创的流行背景\n《鬼灭之刃》在中国大陆的餐饮向联名已有多次。 第一家是肯德基，第二家是茉酸奶——这也是中国大陆地区首个与鬼灭联名的新茶饮品牌，推出了限量周边和特别联名套餐。 2023年12月，瑞幸咖啡与鬼灭之刃推出联名活动，以新品“绯樱拿铁”为核心，一周内卖出1000万杯。 此外，必胜客也推出过联名套餐。\n\n放眼整个茶饮行业，动漫IP联名已成常态：喜茶与《原神》联名，奈雪的茶与《铃芽之旅》联名，沪上阿姨与《光与夜之恋》联名，蜜雪冰城也进行过IP联名。\n\n## 用户可能在哪些场景遇到这个组合词\n在抖音、B站等平台，博主可能用“鲜奶茶喵喵”作为昵称，发布鬼灭之刃二创或奶茶探店内容。\n\n用户可能把茶喵喵奶茶的品牌印象，与鬼灭之刃的某次联名活动记混了，误以为存在“鲜奶茶喵喵”联名。 实际上，目前公开的鬼灭联名茶饮品牌中并没有茶喵喵。",
+      "signature": "16ab50a8043b2acd57d3016b02cdcf1838b0a4a9",
+      "ipId": "light-and-night",
+      "ipName": "光与夜之恋"
     },
     {
-      "url": "https://www.sina.cn/news/detail/5370902445031873.html",
-      "title": "快消联名日报：初音肯德基宝可梦，12 月4 日三条IP 同日上线",
-      "description": "2026 年11 月29 日快消品牌与二次元IP 联名资讯汇总，涵盖沪上阿姨×初音未来、肯德基×樱桃小丸子、星巴克×宝可梦三条核心官宣，明确预售时间、产品套餐及周边配置， ...",
-      "signature": "e1ce266634e883660ea1b5779bf9e59c6bae809c",
-      "ipId": "hatsune-miku",
-      "ipName": "初音未来"
+      "url": "https://detail.1688.com/offer/1042210467876.html",
+      "title": "崩坏3cos服游戏动漫服堂吉诃德联动咖啡女仆爱莉希雅cosplay服装",
+      "description": "阿里巴巴崩坏3cos服游戏动漫服堂吉诃德联动咖啡女仆爱莉希雅cosplay服装，动漫角色扮演服，这里云集了众多的供应商，采购商，制造商。这是崩坏3cos服游戏动漫服堂吉诃 ...",
+      "signature": "033821d039c08ee6d5425bffa344a9704ff5b2eb",
+      "ipId": "bh3",
+      "ipName": "崩坏3"
+    },
+    {
+      "url": "https://kuku.baidu.com/landing/tscp_doc/a2942500b54c1e1bd41011297dfbccb6",
+      "title": "第五人格KFC联动家具怎么获得？2026年活动时间与兑换攻略",
+      "description": "《第五人格》与肯德基联动推出的限定归宿家具名为「肯德基X《第五人格》游戏归宿道具-肯德基侦香纪念」，它并非直接售卖，而是需要玩家到肯德基门店扫码参与H5互动活动 ...",
+      "signature": "18af6d1b6fadb7c75899716e6b686da0f2cb88ff",
+      "ipId": "identity-v",
+      "ipName": "第五人格"
+    },
+    {
+      "url": "https://bj.crntt.com/crn-webapp/spec/ylck/index.jsp?docid=106377525",
+      "title": "可达鸭一鸭难求消费者要警惕被“收割”",
+      "description": "此番肯德基联名宝可梦，原本是搭配六一节套餐，买套餐送玩具，属于肯德基的常规 ... 随着它在年轻群体中破圈，由人气动漫、游戏、电影等热门IP衍生而来的人物模型 ...",
+      "signature": "b92486637c97dec756f806e10b3fcd8cc563f107",
+      "ipId": "pokemon",
+      "ipName": "宝可梦"
+    },
+    {
+      "url": "https://t.cj.sina.cn/articles/view/5633596000/14fc9da60027042id8",
+      "title": "奶茶大战登顶热搜，茶饮品牌为何热衷跟游戏联名",
+      "description": "再加上之前奈雪的茶联动《世界之外》，以及明天CoCo 都可即将开售《战双帕弥什》联名饮品。这个不太冷的冬季里，茶饮品牌仿佛都钟情跟游戏联名。 杯身上是玩家喜爱的高人气 ...",
+      "signature": "c4e8d8a346682a5a14d8a0270586135c7a6d89e4",
+      "ipId": "punishing-gray-raven",
+      "ipName": "战双帕弥什"
+    },
+    {
+      "url": "https://socialbeta.com/campaign/29123",
+      "title": "星巴克× 宝可梦一起涨「芝士」",
+      "description": "训练家们，全体集合！星巴克× 宝可梦冬日联名正式上线，带着全新进化的芝士醇拿铁，把一场宝可梦收集冒险搬进咖啡店。 品牌共上新三款芝士醇拿铁：经典芝士醇拿铁、黑 ...",
+      "signature": "c8aaa3edee8a45a6867211214ab1efb733c2d95b",
+      "ipId": "pokemon",
+      "ipName": "宝可梦"
     }
   ],
   "history": [
@@ -490,7 +529,17 @@
       "errors": 1,
       "searchCredits": 6,
       "scrapeCredits": 5
+    },
+    {
+      "at": "2026-12-08T02:59:29.748Z",
+      "results": 30,
+      "candidates": 11,
+      "processed": 5,
+      "imported": 0,
+      "errors": 2,
+      "searchCredits": 6,
+      "scrapeCredits": 5
     }
   ],
-  "totalEstimatedCredits": 180
+  "totalEstimatedCredits": 191
 }

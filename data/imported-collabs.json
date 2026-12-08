@@ -1372,24 +1372,40 @@
     "brandShort": "爷",
     "category": "tea",
     "region": "中国大陆",
-    "location": "未公布",
+    "location": "爷爷不泡茶全国门店；上海杨浦百联ZX造趣场B1层中庭（上海独家快闪）",
     "startDate": "2026-12-04",
     "endDate": null,
-    "announcedAt": "2026-12-07",
-    "updatedAt": "2026-12-07",
-    "summary": "《以闪亮之名》与茶饮品牌爷爷不泡茶联动，主题为“闪亮由我，「莓」好登场”，公告称12月4日正式开启，更多联动情报待公布；饮品、周边、门店范围及结束时间未公开。",
+    "announcedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "summary": "《以闪亮之名》与茶饮品牌爷爷不泡茶开展草莓主题联动“闪亮由我，「莓」好登场”，官方公告称联动于12月4日正式开启，更多情报后续公布。据媒体报道，联动推出草莓大福Yeah、草莓甜橙茉莉、美十三草莓奶冻三款联名饮品；12月5日至6日在上海杨浦百联ZX造趣场B1层中庭设上海独家快闪，含“一日店长”限时互动、核销限定套餐领取捕梦网挂件等联名纪念周边，以及集章、射箭、打卡拍照与抽奖等活动。整体联动结束日期未公布。",
     "tags": [
-      "餐饮联动",
-      "茶饮",
       "游戏联动",
-      "草莓主题"
+      "茶饮",
+      "换装游戏",
+      "草莓季",
+      "线下快闪",
+      "一日店长"
     ],
     "sources": [
       {
         "title": "「以闪亮之名 × 爷爷不泡茶」联动即将开启 - 以闪亮之名综合讨论 - TapTap 以闪亮之名论坛",
         "source": "www.taptap.cn",
         "url": "https://www.taptap.cn/moment/875080021373354085",
-        "publishedAt": "2026-12-07",
+        "publishedAt": "2026-12-08",
+        "tier": "media"
+      },
+      {
+        "title": "ChineseFoodWiki：爷爷不泡茶 × Shining Nikki / 《以闪亮之名》 (“闪亮由我，「莓」好登场”)",
+        "source": "Chinese Food Wiki",
+        "url": "https://www.chinesefoodwiki.org/index.php?title=Drink_IP_Collab_Timeline&oldid=3182#collab-5d83c49f09bf",
+        "publishedAt": "2026-12-08",
+        "tier": "media"
+      },
+      {
+        "title": "Sina Finance",
+        "source": "Sina Finance",
+        "url": "https://finance.sina.com.cn/jjxw/2026-12-06/doc-inkcerym7630592.shtml",
+        "publishedAt": "2026-12-08",
         "tier": "media"
       },
       {
