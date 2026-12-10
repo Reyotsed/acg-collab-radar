@@ -1,6 +1,6 @@
 {
   "source": "web-discovery",
-  "lastSearchedAt": "2026-12-09T00:07:00.105Z",
+  "lastSearchedAt": "2026-12-10T04:10:08.689Z",
   "seen": {
     "https://zhuanlan.zhihu.com/p/2104578991680131880": {
       "signature": "e55162e5521241410ffaaa9f84e8f68cd228f13a",
@@ -301,6 +301,21 @@
       "signature": "18af6d1b6fadb7c75899716e6b686da0f2cb88ff",
       "status": "ignored",
       "processedAt": "2026-12-09T00:07:00.105Z"
+    },
+    "https://bj.crntt.com/crn-webapp/spec/ylck/index.jsp?docid=106377525": {
+      "signature": "b92486637c97dec756f806e10b3fcd8cc563f107",
+      "status": "ignored",
+      "processedAt": "2026-12-10T04:10:08.689Z"
+    },
+    "https://t.cj.sina.cn/articles/view/5633596000/14fc9da60027042id8": {
+      "signature": "64a38c43eb282c00e47a1bd96fb2ac01d41f946b",
+      "status": "imported",
+      "processedAt": "2026-12-10T04:10:08.689Z"
+    },
+    "https://socialbeta.com/campaign/29123": {
+      "signature": "c8aaa3edee8a45a6867211214ab1efb733c2d95b",
+      "status": "ignored",
+      "processedAt": "2026-12-10T04:10:08.689Z"
     }
   },
   "pending": [
@@ -319,30 +334,6 @@
       "signature": "2ac0e68b5d6f2449e1f947b25905d8e069a17c9c",
       "ipId": "hsr",
       "ipName": "崩坏：星穹铁道"
-    },
-    {
-      "url": "https://bj.crntt.com/crn-webapp/spec/ylck/index.jsp?docid=106377525",
-      "title": "可达鸭一鸭难求消费者要警惕被“收割”",
-      "description": "此番肯德基联名宝可梦，原本是搭配六一节套餐，买套餐送玩具，属于肯德基的常规 ... 随着它在年轻群体中破圈，由人气动漫、游戏、电影等热门IP衍生而来的人物模型 ...",
-      "signature": "b92486637c97dec756f806e10b3fcd8cc563f107",
-      "ipId": "pokemon",
-      "ipName": "宝可梦"
-    },
-    {
-      "url": "https://t.cj.sina.cn/articles/view/5633596000/14fc9da60027042id8",
-      "title": "奶茶大战登顶热搜，茶饮品牌为何热衷跟游戏联名",
-      "description": "再加上之前奈雪的茶联动《世界之外》，以及明天CoCo 都可即将开售《战双帕弥什》联名饮品。这个不太冷的冬季里，茶饮品牌仿佛都钟情跟游戏联名。",
-      "signature": "64a38c43eb282c00e47a1bd96fb2ac01d41f946b",
-      "ipId": "punishing-gray-raven",
-      "ipName": "战双帕弥什"
-    },
-    {
-      "url": "https://socialbeta.com/campaign/29123",
-      "title": "星巴克× 宝可梦一起涨「芝士」",
-      "description": "训练家们，全体集合！星巴克× 宝可梦冬日联名正式上线，带着全新进化的芝士醇拿铁，把一场宝可梦收集冒险搬进咖啡店。 品牌共上新三款芝士醇拿铁：经典芝士醇拿铁、黑 ...",
-      "signature": "c8aaa3edee8a45a6867211214ab1efb733c2d95b",
-      "ipId": "pokemon",
-      "ipName": "宝可梦"
     },
     {
       "url": "https://www.facebook.com/viralcham/posts/%E9%BA%A6%E5%BD%93%E5%8A%B3-x-pok%C3%A9mon-%E8%81%94%E5%90%8D-happy-meal-%E5%A4%A7%E9%A9%AC12%E6%9C%883%E6%97%A5%E4%B8%8A%E7%BA%BF%E5%87%86%E5%A4%87%E7%96%AF%E6%8A%A2%E5%95%A6-%E5%A4%A7%E9%A9%AC-mcdonalds-%E5%AE%A3%E5%B8%83-pok%C3%A9mon-%E8%81%94%E5%90%8D-happy-meal/1640496438105691",
@@ -367,6 +358,38 @@
       "signature": "7ed48b120fab84179173450b4b1a9993206d52f1",
       "ipId": "wuthering-waves",
       "ipName": "鸣潮"
+    },
+    {
+      "url": "https://finance.eastmoney.com/a/202612053948455614.html",
+      "title": "《原神》游戏新版本12月16日上线，将与瑞幸咖啡再次联动",
+      "description": "《原神》游戏新版本12月16日上线，将与瑞幸咖啡再次联动\n\n方便，快捷\n\n此外，《原神》与 **瑞幸咖啡再次联动**，将于12月14日正式上线。\n\n原标题：《原神》游戏新版本12月16日上线，将与瑞幸咖啡再次联动",
+      "signature": "dad33bbc63c680783e3bf79051d523408c93f4c4",
+      "ipId": "genshin",
+      "ipName": "原神"
+    },
+    {
+      "url": "https://kuku.baidu.com/landing/tscp_doc/6fc83c21d559b422efda6ab411f16fca",
+      "title": "鲜奶茶喵喵和鬼灭之刃有什么关系？一文理清所有可能",
+      "description": "放眼整个茶饮行业，动漫IP联名已成常态：喜茶与《原神》联名，奈雪的茶与《铃芽之旅》联名，沪上阿姨与《光与夜之恋》联名，蜜雪冰城也进行过IP联名。与此同时，鬼灭猫版二 ...",
+      "signature": "24b92277fe98715b90d47315f7f36fa6b55159cd",
+      "ipId": "light-and-night",
+      "ipName": "光与夜之恋"
+    },
+    {
+      "url": "https://post.m.smzdm.com/p/am9m7nx4",
+      "title": "绝区零×肯德基重磅联动，妄想天使周边抢购攻略！",
+      "description": "# 绝区零×肯德基重磅联动，妄想天使周边抢购攻略！\n谁懂啊！ 刚刷到官方完整联动情报，妄想天使三小只直接空降肯德基，线下 510 家主题店 + 三波限定套餐，实体谷、发光立牌、实用邦布周边一次性拉满，还有专属游戏兑换码白嫖限定头像称号，作为绝区零老绳匠，第一时间把全套信息扒明白，给想冲的值友整理好完整攻略，避免跑空、买错套餐！\n\n![绝区零×肯德基重磅联动，妄想天使周边抢购攻略！](https://am.zdmimg.com/202607/18/6a5b87cc69ea956.png_e1080.jpg)![绝区零×肯德基重磅联动，妄想天使周边抢购攻略！](https://am.zdmimg.com/202607/18/6a5b867a9201a8497.jpg_e1080.jpg)",
+      "signature": "ff4de343f227a72d7e32a17cecb44e312304783d",
+      "ipId": "zzz",
+      "ipName": "绝区零"
+    },
+    {
+      "url": "https://kuku.baidu.com/landing/tscp_doc/a2942500b54c1e1bd41011297dfbccb6",
+      "title": "第五人格KFC联动家具怎么获得？2026年活动时间与兑换攻略",
+      "description": "《第五人格》与肯德基联动推出的限定归宿家具名为「肯德基X《第五人格》游戏归宿道具-肯德基侦香纪念」，它并非直接售卖，而是需要玩家到肯德基门店扫码参与H5互动活动才能获得。\n\n## KFC联动家具是什么？现在还能获取吗？\n这款家具的完整名称为「肯德基X《第五人格》游戏归宿道具-肯德基侦香纪念」，属于归宿系统中的装饰道具礼包，玩家领取后可在归宿场景内摆放展示。",
+      "signature": "56da257d3dafc87f4670d11fc213ef5b14860741",
+      "ipId": "identity-v",
+      "ipName": "第五人格"
     }
   ],
   "history": [
@@ -559,7 +582,17 @@
       "errors": 2,
       "searchCredits": 6,
       "scrapeCredits": 5
+    },
+    {
+      "at": "2026-12-10T04:10:08.689Z",
+      "results": 30,
+      "candidates": 12,
+      "processed": 5,
+      "imported": 1,
+      "errors": 2,
+      "searchCredits": 6,
+      "scrapeCredits": 5
     }
   ],
-  "totalEstimatedCredits": 202
+  "totalEstimatedCredits": 213
 }
