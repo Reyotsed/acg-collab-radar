@@ -1,6 +1,6 @@
 {
   "source": "web-discovery",
-  "lastSearchedAt": "2026-12-10T04:10:08.689Z",
+  "lastSearchedAt": "2026-12-11T06:36:58.345Z",
   "seen": {
     "https://zhuanlan.zhihu.com/p/2104578991680131880": {
       "signature": "e55162e5521241410ffaaa9f84e8f68cd228f13a",
@@ -316,6 +316,21 @@
       "signature": "c8aaa3edee8a45a6867211214ab1efb733c2d95b",
       "status": "ignored",
       "processedAt": "2026-12-10T04:10:08.689Z"
+    },
+    "https://www.facebook.com/viralcham/posts/%E9%BA%A6%E5%BD%93%E5%8A%B3-x-pok%C3%A9mon-%E8%81%94%E5%90%8D-happy-meal-%E5%A4%A7%E9%A9%AC12%E6%9C%883%E6%97%A5%E4%B8%8A%E7%BA%BF%E5%87%86%E5%A4%87%E7%96%AF%E6%8A%A2%E5%95%A6-%E5%A4%A7%E9%A9%AC-mcdonalds-%E5%AE%A3%E5%B8%83-pok%C3%A9mon-%E8%81%94%E5%90%8D-happy-meal/1640496438105691": {
+      "signature": "bddfb26ddf04506077f8104c5064ba61b13a6aa2",
+      "status": "ignored",
+      "processedAt": "2026-12-11T06:36:58.345Z"
+    },
+    "https://www.instagram.com/p/DgcM118AeLY": {
+      "signature": "568465b4b944931e83b54ec2f3012658cd6d6ae5",
+      "status": "ignored",
+      "processedAt": "2026-12-11T06:36:58.345Z"
+    },
+    "https://3g.sina.com.cn/news/detail/5371720005586943.html": {
+      "signature": "7ed48b120fab84179173450b4b1a9993206d52f1",
+      "status": "ignored",
+      "processedAt": "2026-12-11T06:36:58.345Z"
     }
   },
   "pending": [
@@ -334,30 +349,6 @@
       "signature": "2ac0e68b5d6f2449e1f947b25905d8e069a17c9c",
       "ipId": "hsr",
       "ipName": "崩坏：星穹铁道"
-    },
-    {
-      "url": "https://www.facebook.com/viralcham/posts/%E9%BA%A6%E5%BD%93%E5%8A%B3-x-pok%C3%A9mon-%E8%81%94%E5%90%8D-happy-meal-%E5%A4%A7%E9%A9%AC12%E6%9C%883%E6%97%A5%E4%B8%8A%E7%BA%BF%E5%87%86%E5%A4%87%E7%96%AF%E6%8A%A2%E5%95%A6-%E5%A4%A7%E9%A9%AC-mcdonalds-%E5%AE%A3%E5%B8%83-pok%C3%A9mon-%E8%81%94%E5%90%8D-happy-meal/1640496438105691",
-      "title": "麦当劳x Pokémon 联名Happy Meal 大马12月3日上线😍⚡⚡ 准备疯抢啦 ...",
-      "description": "麦当劳x Pokémon 联名Happy Meal 大马12月3日上线 ⚡⚡ 准备疯抢啦 大马McDonald's 宣布Pokémon 联名 Happy Meal 将会在12月3日推出！超可爱的McD x Pokemon ...",
-      "signature": "bddfb26ddf04506077f8104c5064ba61b13a6aa2",
-      "ipId": "pokemon",
-      "ipName": "宝可梦"
-    },
-    {
-      "url": "https://www.instagram.com/p/DgcM118AeLY",
-      "title": "麦当劳这次没有忘记马来西亚了⚡️ 把全套15款Pokémon 玩具带来啦 ...",
-      "description": "据官方资料显示，这一款联名将会有3 种主题包装盒、15款联名玩具还宝可梦卡✨！大马精灵宠物师们Are you readyyy~ . . #McDonalds #Pokemon #Happymeal #麦当劳宝可梦联名# ...",
-      "signature": "568465b4b944931e83b54ec2f3012658cd6d6ae5",
-      "ipId": "pokemon",
-      "ipName": "宝可梦"
-    },
-    {
-      "url": "https://3g.sina.com.cn/news/detail/5371720005586943.html",
-      "title": "把披萨和阳光装进画里，鸣潮日服联动把日常氛围感拉满|必胜客",
-      "description": "游戏博主分享了《鸣潮》日服与必胜客联动活动的宣传插画。内容包含多张二次元角色在室内场景享用披萨、薯条等快餐的立绘，展示了角色手持披萨盒、食用食物及互动的画面 ...",
-      "signature": "7ed48b120fab84179173450b4b1a9993206d52f1",
-      "ipId": "wuthering-waves",
-      "ipName": "鸣潮"
     },
     {
       "url": "https://finance.eastmoney.com/a/202612053948455614.html",
@@ -390,6 +381,14 @@
       "signature": "56da257d3dafc87f4670d11fc213ef5b14860741",
       "ipId": "identity-v",
       "ipName": "第五人格"
+    },
+    {
+      "url": "https://t.cj.sina.cn/articles/view/5633596000/14fc9da60027042id8",
+      "title": "奶茶大战登顶热搜，茶饮品牌为何热衷跟游戏联名",
+      "description": "再加上之前奈雪的茶联动《世界之外》，以及明天CoCo 都可即将开售《战双帕弥什》联名饮品。这个不太冷的冬季里，茶饮品牌仿佛都钟情跟游戏联名。 杯身上是玩家喜爱的高人气 ...",
+      "signature": "c4e8d8a346682a5a14d8a0270586135c7a6d89e4",
+      "ipId": "punishing-gray-raven",
+      "ipName": "战双帕弥什"
     }
   ],
   "history": [
@@ -592,7 +591,17 @@
       "errors": 2,
       "searchCredits": 6,
       "scrapeCredits": 5
+    },
+    {
+      "at": "2026-12-11T06:36:58.345Z",
+      "results": 23,
+      "candidates": 10,
+      "processed": 5,
+      "imported": 0,
+      "errors": 2,
+      "searchCredits": 6,
+      "scrapeCredits": 5
     }
   ],
-  "totalEstimatedCredits": 213
+  "totalEstimatedCredits": 224
 }
