@@ -445,6 +445,12 @@
       "processedAt": "2026-11-05T11:38:12.053Z",
       "reason": "标题未命中候选词"
     },
+    "4912": {
+      "status": "ignored",
+      "contentHash": "319ae0d5e6145d889b48eef6facae2b9b95160c7",
+      "processedAt": "2026-12-12T06:34:05.234Z",
+      "reason": "标题未命中候选词"
+    },
     "4913": {
       "status": "ignored",
       "contentHash": "6c9499c987e95f2e139aa2a0796d098ab1a5c058",

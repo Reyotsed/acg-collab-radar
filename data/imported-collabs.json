@@ -153,70 +153,6 @@
     ]
   },
   {
-    "id": "imported-4ecd280040e7",
-    "ipIds": [
-      "hatsune-miku"
-    ],
-    "title": "沪上阿姨×初音未来·未来有你2026演唱会",
-    "brand": "沪上阿姨",
-    "brandShort": "沪",
-    "category": "tea",
-    "region": "中国大陆",
-    "location": "上海指定门店（14家）",
-    "startDate": "2026-10-26",
-    "endDate": null,
-    "endRule": "while_supplies_last",
-    "announcedAt": "2026-11-02",
-    "updatedAt": "2026-11-02",
-    "summary": "沪上阿姨与初音未来围绕“未来有你2026演唱会”在上海指定门店推出联名活动，主题为游乐园。2026-10-26 10:00起微信小程序开启，2026-10-27 10:00起外卖平台上线；推出“未来有你·双杯周边套餐”，含两杯饮品、旋转杯套、双杯纸袋和抽拉明信片，6家打卡店可获联名贴纸。",
-    "tags": [
-      "初音未来",
-      "沪上阿姨",
-      "奶茶",
-      "上海",
-      "未来有你2026",
-      "联名套餐",
-      "周边"
-    ],
-    "sources": [
-      {
-        "title": "去上海喝杯奶茶，杯套旋转木马，把初音未来请进现实|沪上阿姨|初音未来|新创华|未来有你 2026 演唱会_新浪新闻",
-        "source": "www.sina.cn",
-        "url": "https://www.sina.cn/news/detail/5356456656241028.html",
-        "publishedAt": "2026-11-02",
-        "tier": "media"
-      },
-      {
-        "title": "ChineseFoodWiki：Auntea Jenny × Hatsune Miku / 初音未来 · MIKU WITH YOU 2026 (“未来有你2026演唱会”)",
-        "source": "Chinese Food Wiki",
-        "url": "https://www.chinesefoodwiki.org/index.php?title=Drink_IP_Collab_Timeline&oldid=3147#collab-c6051eaeeb10",
-        "publishedAt": "2026-11-02",
-        "tier": "media"
-      },
-      {
-        "title": "Sina / Hatsune Miku Weibo",
-        "source": "Sina / Hatsune Miku Weibo",
-        "url": "https://www.sina.cn/news/detail/5356457434022591.html",
-        "publishedAt": "2026-11-02",
-        "tier": "media"
-      },
-      {
-        "title": "FindKizashi",
-        "source": "FindKizashi",
-        "url": "https://findkizashi.com/articles/auntea-jenny-hatsune-miku-with-you-2026-collab-shanghai/",
-        "publishedAt": "2026-11-02",
-        "tier": "media"
-      },
-      {
-        "title": "vgover",
-        "source": "vgover",
-        "url": "https://www.vgover.com/news/241890",
-        "publishedAt": "2026-11-02",
-        "tier": "media"
-      }
-    ]
-  },
-  {
     "id": "imported-9dee98abe8ba",
     "ipIds": [
       "tgcf"
@@ -1418,36 +1354,88 @@
     ]
   },
   {
-    "id": "imported-36228e4d499e",
+    "id": "imported-2bb0276719d8",
     "ipIds": [
       "punishing-gray-raven"
     ],
-    "title": "霸王茶姬CHAGEE × 逆水寒手游 全国联动",
-    "brand": "霸王茶姬CHAGEE",
-    "brandShort": "霸",
+    "title": "《战双帕弥什》×CoCo 联动",
+    "brand": "CoCo都可",
+    "brandShort": "C",
     "category": "tea",
     "region": "中国大陆",
-    "location": "未公布",
-    "startDate": "2026-12-04",
+    "location": "全国 CoCo 都可门店",
+    "startDate": "2026-12-05",
     "endDate": null,
-    "endRule": "while_supplies_last",
-    "announcedAt": "2026-12-04",
-    "updatedAt": "2026-12-04",
-    "summary": "这是一篇报道茶饮品牌与游戏联名热潮的财经资讯，并不是单个品牌的官方公告。正文和海报重点展示了霸王茶姬CHAGEE与《逆水寒手游》的全国联动：12月4日上线联名系列饮品（如“玉山兰音”“晴山栖谷”），并推出联名主题门店；在主题店购买任意1杯联名系列好茶，即可参与“集贴纸抽好礼”，集齐4枚贴纸可参与扭蛋抽奖，联动曲《干杯吧同门》同日全平台上线。稿件还提到爷爷不泡茶×《以闪亮之名》、奈雪的茶×《世界之外》、CoCo都可×《战双帕弥什》等同期联名，以及此前霸王茶姬×《王者荣耀》的“种茶得茶”合作，但这些内容并不是本次联名的主要企划。活动结束日期未公布。",
+    "announcedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "summary": "CoCo都可与《战双帕弥什》开展七周年联动，自2026-12-05起推出联名饮品；购买联名单杯/双杯套餐可得对应人物的联名杯、杯套、保温袋，单杯套餐含光栅卡，双杯套餐含光栅卡和亚克力摇摇乐。活动为全国门店参与，结束日期未明确公布。",
     "tags": [
-      "茶饮",
-      "游戏联动",
-      "霸王茶姬",
-      "逆水寒手游",
-      "主题门店",
-      "集贴纸"
+      "战双帕弥什",
+      "CoCo都可",
+      "茶饮联动",
+      "七周年",
+      "联名周边"
     ],
     "sources": [
       {
-        "title": "奶茶大战登顶热搜，茶饮品牌为何热衷跟游戏联名_新浪财经",
-        "source": "t.cj.sina.cn",
-        "url": "https://t.cj.sina.cn/articles/view/5633596000/14fc9da60027042id8",
-        "publishedAt": "2026-12-04",
+        "title": "指挥官的七年礼物：把帕弥什里的她们捧在手心|CoCo 都可|战双帕弥什_新浪新闻",
+        "source": "sina.cn",
+        "url": "https://sina.cn/news/detail/5372704351584633.html",
+        "publishedAt": "2026-12-12",
+        "tier": "media"
+      },
+      {
+        "title": "ChineseFoodWiki：CoCo都可 × Punishing: Gray Raven / 《战双帕弥什》 (seventh-anniversary collab)",
+        "source": "Chinese Food Wiki",
+        "url": "https://www.chinesefoodwiki.org/index.php?title=Drink_IP_Collab_Timeline&oldid=3188#collab-2d349728c687",
+        "publishedAt": "2026-12-12",
+        "tier": "media"
+      },
+      {
+        "title": "17173",
+        "source": "17173",
+        "url": "http://news.17173.com/content/12072026/193010142.shtml",
+        "publishedAt": "2026-12-12",
+        "tier": "media"
+      }
+    ]
+  },
+  {
+    "id": "imported-4e556ea180e8",
+    "ipIds": [
+      "hatsune-miku"
+    ],
+    "title": "沪上阿姨×初音未来联名",
+    "brand": "沪上阿姨（Auntea Jenny）",
+    "brandShort": "沪",
+    "category": "tea",
+    "region": "中国大陆",
+    "location": "全国",
+    "startDate": "2026-12-04",
+    "endDate": null,
+    "announcedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "summary": "沪上阿姨与初音未来开展全国联名，初音未来担任“摩登茶咖推荐官”，2026-12-04全国上线，推出定制联名包装及周边套餐，部分氛围店和主题店提供额外周边；美团超品日阶段为12月4日至12月6日。主联名企划未明确公布结束日期。",
+    "tags": [
+      "茶饮",
+      "初音未来",
+      "联名",
+      "全国",
+      "周边"
+    ],
+    "sources": [
+      {
+        "title": "沪上阿姨的微博_新浪新闻",
+        "source": "www.sina.cn",
+        "url": "https://www.sina.cn/media/3921865344",
+        "publishedAt": "2026-12-12",
+        "tier": "media"
+      },
+      {
+        "title": "ChineseFoodWiki：Auntea Jenny × Hatsune Miku / 初音未来 (“摩登茶咖推荐官” nationwide wave)",
+        "source": "Chinese Food Wiki",
+        "url": "https://www.chinesefoodwiki.org/index.php?title=Drink_IP_Collab_Timeline&oldid=3188#collab-a87664fd0ce9",
+        "publishedAt": "2026-12-12",
         "tier": "media"
       }
     ]

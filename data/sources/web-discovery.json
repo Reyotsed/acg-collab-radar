@@ -1,6 +1,6 @@
 {
   "source": "web-discovery",
-  "lastSearchedAt": "2026-12-11T06:36:58.345Z",
+  "lastSearchedAt": "2026-12-12T06:35:20.196Z",
   "seen": {
     "https://zhuanlan.zhihu.com/p/2104578991680131880": {
       "signature": "e55162e5521241410ffaaa9f84e8f68cd228f13a",
@@ -223,9 +223,9 @@
       "processedAt": "2026-12-02T11:49:05.409Z"
     },
     "https://kuku.baidu.com/landing/tscp_doc/6fc83c21d559b422efda6ab411f16fca": {
-      "signature": "16ab50a8043b2acd57d3016b02cdcf1838b0a4a9",
+      "signature": "24b92277fe98715b90d47315f7f36fa6b55159cd",
       "status": "ignored",
-      "processedAt": "2026-12-09T00:07:00.105Z"
+      "processedAt": "2026-12-12T06:35:20.196Z"
     },
     "https://www.tiktok.com/@chihuo.my/video/7714729562608766229": {
       "signature": "4ca2a5ab410c47ba3aab8c035f0b95317c5b78fd",
@@ -233,9 +233,9 @@
       "processedAt": "2026-12-03T15:53:43.676Z"
     },
     "https://post.m.smzdm.com/p/am9m7nx4": {
-      "signature": "1a46fbe4ab24626146c1c00e8cf3bc3e491ff731",
+      "signature": "ff4de343f227a72d7e32a17cecb44e312304783d",
       "status": "ignored",
-      "processedAt": "2026-12-04T13:33:52.689Z"
+      "processedAt": "2026-12-12T06:35:20.196Z"
     },
     "https://www.36kr.com/p/4097253606081793": {
       "signature": "05f16ba5c0b34495e6093a1b4b5faefffdf30893",
@@ -278,9 +278,9 @@
       "processedAt": "2026-12-06T21:17:38.309Z"
     },
     "https://finance.eastmoney.com/a/202612053948455614.html": {
-      "signature": "6b7645228a7aa1ddab74000987f6bfffbbb5ec06",
+      "signature": "dad33bbc63c680783e3bf79051d523408c93f4c4",
       "status": "ignored",
-      "processedAt": "2026-12-08T02:59:29.748Z"
+      "processedAt": "2026-12-12T06:35:20.196Z"
     },
     "https://www.sina.cn/news/detail/5364023357081950.html": {
       "signature": "8148b327520ab8a321e13360a563f2bc1eb1eb42",
@@ -351,30 +351,6 @@
       "ipName": "崩坏：星穹铁道"
     },
     {
-      "url": "https://finance.eastmoney.com/a/202612053948455614.html",
-      "title": "《原神》游戏新版本12月16日上线，将与瑞幸咖啡再次联动",
-      "description": "《原神》游戏新版本12月16日上线，将与瑞幸咖啡再次联动\n\n方便，快捷\n\n此外，《原神》与 **瑞幸咖啡再次联动**，将于12月14日正式上线。\n\n原标题：《原神》游戏新版本12月16日上线，将与瑞幸咖啡再次联动",
-      "signature": "dad33bbc63c680783e3bf79051d523408c93f4c4",
-      "ipId": "genshin",
-      "ipName": "原神"
-    },
-    {
-      "url": "https://kuku.baidu.com/landing/tscp_doc/6fc83c21d559b422efda6ab411f16fca",
-      "title": "鲜奶茶喵喵和鬼灭之刃有什么关系？一文理清所有可能",
-      "description": "放眼整个茶饮行业，动漫IP联名已成常态：喜茶与《原神》联名，奈雪的茶与《铃芽之旅》联名，沪上阿姨与《光与夜之恋》联名，蜜雪冰城也进行过IP联名。与此同时，鬼灭猫版二 ...",
-      "signature": "24b92277fe98715b90d47315f7f36fa6b55159cd",
-      "ipId": "light-and-night",
-      "ipName": "光与夜之恋"
-    },
-    {
-      "url": "https://post.m.smzdm.com/p/am9m7nx4",
-      "title": "绝区零×肯德基重磅联动，妄想天使周边抢购攻略！",
-      "description": "# 绝区零×肯德基重磅联动，妄想天使周边抢购攻略！\n谁懂啊！ 刚刷到官方完整联动情报，妄想天使三小只直接空降肯德基，线下 510 家主题店 + 三波限定套餐，实体谷、发光立牌、实用邦布周边一次性拉满，还有专属游戏兑换码白嫖限定头像称号，作为绝区零老绳匠，第一时间把全套信息扒明白，给想冲的值友整理好完整攻略，避免跑空、买错套餐！\n\n![绝区零×肯德基重磅联动，妄想天使周边抢购攻略！](https://am.zdmimg.com/202607/18/6a5b87cc69ea956.png_e1080.jpg)![绝区零×肯德基重磅联动，妄想天使周边抢购攻略！](https://am.zdmimg.com/202607/18/6a5b867a9201a8497.jpg_e1080.jpg)",
-      "signature": "ff4de343f227a72d7e32a17cecb44e312304783d",
-      "ipId": "zzz",
-      "ipName": "绝区零"
-    },
-    {
       "url": "https://kuku.baidu.com/landing/tscp_doc/a2942500b54c1e1bd41011297dfbccb6",
       "title": "第五人格KFC联动家具怎么获得？2026年活动时间与兑换攻略",
       "description": "《第五人格》与肯德基联动推出的限定归宿家具名为「肯德基X《第五人格》游戏归宿道具-肯德基侦香纪念」，它并非直接售卖，而是需要玩家到肯德基门店扫码参与H5互动活动才能获得。\n\n## KFC联动家具是什么？现在还能获取吗？\n这款家具的完整名称为「肯德基X《第五人格》游戏归宿道具-肯德基侦香纪念」，属于归宿系统中的装饰道具礼包，玩家领取后可在归宿场景内摆放展示。",
@@ -389,6 +365,22 @@
       "signature": "c4e8d8a346682a5a14d8a0270586135c7a6d89e4",
       "ipId": "punishing-gray-raven",
       "ipName": "战双帕弥什"
+    },
+    {
+      "url": "https://www.dealmoon.com/post/3283983",
+      "title": "麦当劳又出联名了！12月15日正式上线！ - Dealmoon",
+      "description": "麦当劳官宣全新的 UNO × ANIME Happy Meal 动漫联名儿童套餐！ 这次将经典UNO卡牌与热门动漫IP结合，包括大家熟悉的火影忍者、博人传、间谍过家家等。",
+      "signature": "fb350d87f4480c1dc9e7f8a98c63b006d51ec75e",
+      "ipId": "spy-family",
+      "ipName": "间谍过家家"
+    },
+    {
+      "url": "https://kuku.baidu.com/landing/tscp_doc/88615d7bc9f69ed8b151a13d9ab90c39",
+      "title": "汉堡王终末地联名套餐怎么买？2026活动时间与周边获取指南",
+      "description": "## 联名活动速览本次联名是汉堡王与《明日方舟：终末地》的限时合作，联动角色为佩丽卡、祀、明河三位干员。活动时间为2026年11月5日至11月12日，首日11点开售，之后每天10 ...",
+      "signature": "fbf289bdae5ba79add42e55e40e71d8351b36d08",
+      "ipId": "arknights-endfield",
+      "ipName": "明日方舟：终末地"
     }
   ],
   "history": [
@@ -601,7 +593,17 @@
       "errors": 2,
       "searchCredits": 6,
       "scrapeCredits": 5
+    },
+    {
+      "at": "2026-12-12T06:35:20.196Z",
+      "results": 22,
+      "candidates": 9,
+      "processed": 5,
+      "imported": 0,
+      "errors": 2,
+      "searchCredits": 6,
+      "scrapeCredits": 5
     }
   ],
-  "totalEstimatedCredits": 224
+  "totalEstimatedCredits": 235
 }
