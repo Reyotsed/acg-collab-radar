@@ -1,6 +1,6 @@
 {
   "source": "web-discovery",
-  "lastSearchedAt": "2026-12-13T05:14:07.913Z",
+  "lastSearchedAt": "2026-12-14T04:24:42.972Z",
   "seen": {
     "https://zhuanlan.zhihu.com/p/2104578991680131880": {
       "signature": "e55162e5521241410ffaaa9f84e8f68cd228f13a",
@@ -333,9 +333,19 @@
       "processedAt": "2026-12-11T06:36:58.345Z"
     },
     "https://www.dealmoon.com/post/3283983": {
-      "signature": "fb350d87f4480c1dc9e7f8a98c63b006d51ec75e",
+      "signature": "f6e662dbb29083ab66267931fdcabac71907edf8",
       "status": "ignored",
-      "processedAt": "2026-12-13T05:14:07.913Z"
+      "processedAt": "2026-12-14T04:24:42.972Z"
+    },
+    "https://kuku.baidu.com/landing/tscp_doc/88615d7bc9f69ed8b151a13d9ab90c39": {
+      "signature": "fbf289bdae5ba79add42e55e40e71d8351b36d08",
+      "status": "ignored",
+      "processedAt": "2026-12-14T04:24:42.972Z"
+    },
+    "https://m.bilibili.com/video/BV1ALCczPEpx": {
+      "signature": "a16d248d38ffe4a053a4c64958ca4ff2f699ba82",
+      "status": "ignored",
+      "processedAt": "2026-12-14T04:24:42.972Z"
     }
   },
   "pending": [
@@ -356,12 +366,12 @@
       "ipName": "崩坏：星穹铁道"
     },
     {
-      "url": "https://kuku.baidu.com/landing/tscp_doc/88615d7bc9f69ed8b151a13d9ab90c39",
-      "title": "汉堡王终末地联名套餐怎么买？2026活动时间与周边获取指南",
-      "description": "## 联名活动速览本次联名是汉堡王与《明日方舟：终末地》的限时合作，联动角色为佩丽卡、祀、明河三位干员。活动时间为2026年11月5日至11月12日，首日11点开售，之后每天10 ...",
-      "signature": "fbf289bdae5ba79add42e55e40e71d8351b36d08",
-      "ipId": "arknights-endfield",
-      "ipName": "明日方舟：终末地"
+      "url": "https://kuku.baidu.com/landing/tscp_doc/a2942500b54c1e1bd41011297dfbccb6",
+      "title": "第五人格KFC联动家具怎么获得？2026年活动时间与兑换攻略",
+      "description": "# 第五人格KFC联动家具怎么获得？2026年活动时间与兑换攻略\n《第五人格》与肯德基联动推出的限定归宿家具名为「肯德基X《第五人格》游戏归宿道具-肯德基侦香纪念」，它并非直接售卖，而是需要玩家到肯德基门店扫码参与H5互动活动才能获得。\n\n## KFC联动家具是什么？现在还能获取吗？\n这款家具的完整名称为「肯德基X《第五人格》游戏归宿道具-肯德基侦香纪念」，属于归宿系统中的装饰道具礼包，玩家领取后可在归宿场景内摆放展示。",
+      "signature": "ead06a83717bba030df2aa484633d74da984069e",
+      "ipId": "identity-v",
+      "ipName": "第五人格"
     }
   ],
   "history": [
@@ -594,7 +604,17 @@
       "errors": 2,
       "searchCredits": 6,
       "scrapeCredits": 5
+    },
+    {
+      "at": "2026-12-14T04:24:42.972Z",
+      "results": 23,
+      "candidates": 6,
+      "processed": 5,
+      "imported": 0,
+      "errors": 2,
+      "searchCredits": 6,
+      "scrapeCredits": 5
     }
   ],
-  "totalEstimatedCredits": 246
+  "totalEstimatedCredits": 257
 }
