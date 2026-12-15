@@ -1,6 +1,6 @@
 {
   "source": "web-discovery",
-  "lastSearchedAt": "2026-12-14T04:24:42.972Z",
+  "lastSearchedAt": "2026-12-15T10:49:49.160Z",
   "seen": {
     "https://zhuanlan.zhihu.com/p/2104578991680131880": {
       "signature": "e55162e5521241410ffaaa9f84e8f68cd228f13a",
@@ -298,9 +298,9 @@
       "processedAt": "2026-12-09T00:07:00.105Z"
     },
     "https://kuku.baidu.com/landing/tscp_doc/a2942500b54c1e1bd41011297dfbccb6": {
-      "signature": "56da257d3dafc87f4670d11fc213ef5b14860741",
+      "signature": "ead06a83717bba030df2aa484633d74da984069e",
       "status": "ignored",
-      "processedAt": "2026-12-13T05:14:07.913Z"
+      "processedAt": "2026-12-15T10:49:49.160Z"
     },
     "https://bj.crntt.com/crn-webapp/spec/ylck/index.jsp?docid=106377525": {
       "signature": "b92486637c97dec756f806e10b3fcd8cc563f107",
@@ -346,6 +346,16 @@
       "signature": "a16d248d38ffe4a053a4c64958ca4ff2f699ba82",
       "status": "ignored",
       "processedAt": "2026-12-14T04:24:42.972Z"
+    },
+    "https://kuku.baidu.com/landing/tscp_doc/d5506227c54bdfddd0210516fbf416d4": {
+      "signature": "9382d22eb7571c918abdebf76758dbceaffd69d1",
+      "status": "ignored",
+      "processedAt": "2026-12-15T10:49:49.160Z"
+    },
+    "https://collabo-cafe.com/zh-hans/events/collabo/kimetsu-mcdonalds-crew-set-2026": {
+      "signature": "9123cebaeafb28d68211a8c9764a0bc5d969a3a5",
+      "status": "ignored",
+      "processedAt": "2026-12-15T10:49:49.160Z"
     }
   },
   "pending": [
@@ -366,12 +376,20 @@
       "ipName": "崩坏：星穹铁道"
     },
     {
-      "url": "https://kuku.baidu.com/landing/tscp_doc/a2942500b54c1e1bd41011297dfbccb6",
-      "title": "第五人格KFC联动家具怎么获得？2026年活动时间与兑换攻略",
-      "description": "# 第五人格KFC联动家具怎么获得？2026年活动时间与兑换攻略\n《第五人格》与肯德基联动推出的限定归宿家具名为「肯德基X《第五人格》游戏归宿道具-肯德基侦香纪念」，它并非直接售卖，而是需要玩家到肯德基门店扫码参与H5互动活动才能获得。\n\n## KFC联动家具是什么？现在还能获取吗？\n这款家具的完整名称为「肯德基X《第五人格》游戏归宿道具-肯德基侦香纪念」，属于归宿系统中的装饰道具礼包，玩家领取后可在归宿场景内摆放展示。",
-      "signature": "ead06a83717bba030df2aa484633d74da984069e",
-      "ipId": "identity-v",
-      "ipName": "第五人格"
+      "url": "https://www.sohu.com/a/1114515422_122598898",
+      "title": "《鬼灭之刃》与麦当劳联动开启，炭治郎等人的“员工”造型手办即将发售",
+      "description": "本次推出的手办角色包括灶门炭治郎、我妻善逸和嘴平伊之助。设计上，三位角色分别怀抱着麦当劳的经典产品——巨无霸汉堡、薯条和饮料。当三款手办 ...",
+      "signature": "8a36352c928107914bcfe0603371c34d3f7b8c3a",
+      "ipId": "demon-slayer",
+      "ipName": "鬼灭之刃"
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5375329516652813.html",
+      "title": "把游戏角色装进咖啡杯里，这联名周边有点东西",
+      "description": "博主分享Familiar Coffee 与ZMJJKK 的联名周边及门店信息。图片展示了成都Familiar Coffee 的店铺外观、印有持枪卡通角色的红色海报，以及冰箱贴、日历等周边设计效果 ...",
+      "signature": "0a6c4453597f01287da41e3b8028467db5630936",
+      "ipId": "jujutsu-kaisen",
+      "ipName": "咒术回战"
     }
   ],
   "history": [
@@ -614,7 +632,17 @@
       "errors": 2,
       "searchCredits": 6,
       "scrapeCredits": 5
+    },
+    {
+      "at": "2026-12-15T10:49:49.160Z",
+      "results": 30,
+      "candidates": 7,
+      "processed": 5,
+      "imported": 0,
+      "errors": 2,
+      "searchCredits": 6,
+      "scrapeCredits": 5
     }
   ],
-  "totalEstimatedCredits": 257
+  "totalEstimatedCredits": 268
 }
