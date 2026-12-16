@@ -1,6 +1,6 @@
 {
   "source": "web-discovery",
-  "lastSearchedAt": "2026-12-15T10:49:49.160Z",
+  "lastSearchedAt": "2026-12-16T21:44:39.572Z",
   "seen": {
     "https://zhuanlan.zhihu.com/p/2104578991680131880": {
       "signature": "e55162e5521241410ffaaa9f84e8f68cd228f13a",
@@ -356,6 +356,26 @@
       "signature": "9123cebaeafb28d68211a8c9764a0bc5d969a3a5",
       "status": "ignored",
       "processedAt": "2026-12-15T10:49:49.160Z"
+    },
+    "https://www.mk.co.kr/cn/business/12225035": {
+      "signature": "2ac0e68b5d6f2449e1f947b25905d8e069a17c9c",
+      "status": "ignored",
+      "processedAt": "2026-12-16T21:44:39.572Z"
+    },
+    "https://www.sohu.com/a/1114515422_122598898": {
+      "signature": "8a36352c928107914bcfe0603371c34d3f7b8c3a",
+      "status": "ignored",
+      "processedAt": "2026-12-16T21:44:39.572Z"
+    },
+    "https://www.sina.cn/news/detail/5375329516652813.html": {
+      "signature": "0a6c4453597f01287da41e3b8028467db5630936",
+      "status": "ignored",
+      "processedAt": "2026-12-16T21:44:39.572Z"
+    },
+    "https://www.163.com/dy/article/LE96HV4L0538V6NF.html": {
+      "signature": "5073caf587001911b584099a28ef563ea6a28642",
+      "status": "imported",
+      "processedAt": "2026-12-16T21:44:39.572Z"
     }
   },
   "pending": [
@@ -368,28 +388,12 @@
       "ipName": "鸣潮"
     },
     {
-      "url": "https://www.mk.co.kr/cn/business/12225035",
-      "title": "“白种元也与视频博主、角色携手”……餐饮业的粉丝营销",
-      "description": "Mega MGC Coffee则与全球游戏《崩坏：星穹铁道》合作推出角色周边，并表示今年上半年通过IP联名活动带来的门店到访及购买次数约达300万次。 五九披萨与《宫》的联名海报。[ ...",
-      "signature": "2ac0e68b5d6f2449e1f947b25905d8e069a17c9c",
-      "ipId": "hsr",
-      "ipName": "崩坏：星穹铁道"
-    },
-    {
-      "url": "https://www.sohu.com/a/1114515422_122598898",
-      "title": "《鬼灭之刃》与麦当劳联动开启，炭治郎等人的“员工”造型手办即将发售",
-      "description": "本次推出的手办角色包括灶门炭治郎、我妻善逸和嘴平伊之助。设计上，三位角色分别怀抱着麦当劳的经典产品——巨无霸汉堡、薯条和饮料。当三款手办 ...",
-      "signature": "8a36352c928107914bcfe0603371c34d3f7b8c3a",
-      "ipId": "demon-slayer",
-      "ipName": "鬼灭之刃"
-    },
-    {
-      "url": "https://www.sina.cn/news/detail/5375329516652813.html",
-      "title": "把游戏角色装进咖啡杯里，这联名周边有点东西",
-      "description": "博主分享Familiar Coffee 与ZMJJKK 的联名周边及门店信息。图片展示了成都Familiar Coffee 的店铺外观、印有持枪卡通角色的红色海报，以及冰箱贴、日历等周边设计效果 ...",
-      "signature": "0a6c4453597f01287da41e3b8028467db5630936",
-      "ipId": "jujutsu-kaisen",
-      "ipName": "咒术回战"
+      "url": "https://kuku.baidu.com/landing/tscp_doc/5eded0513971813fc5656ad6ed50c083",
+      "title": "第五人格×KFC联动全解析：三弹限定皮肤获取方式与时间线汇总",
+      "description": "《第五人格》与肯德基的联动，是游戏官方与快餐品牌合作推出的限定活动，核心内容包括限定皮肤、联动套餐兑换码以及线下主题店体验。玩家通过完成游戏内对战任务可免费 ...",
+      "signature": "69381a2fa5a0d4a2ae2c1caba6e89c677058903a",
+      "ipId": "identity-v",
+      "ipName": "第五人格"
     }
   ],
   "history": [
@@ -642,7 +646,17 @@
       "errors": 2,
       "searchCredits": 6,
       "scrapeCredits": 5
+    },
+    {
+      "at": "2026-12-16T21:44:39.572Z",
+      "results": 30,
+      "candidates": 6,
+      "processed": 5,
+      "imported": 1,
+      "errors": 1,
+      "searchCredits": 6,
+      "scrapeCredits": 5
     }
   ],
-  "totalEstimatedCredits": 268
+  "totalEstimatedCredits": 279
 }
