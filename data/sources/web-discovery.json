@@ -1,6 +1,6 @@
 {
   "source": "web-discovery",
-  "lastSearchedAt": "2026-12-16T21:44:39.572Z",
+  "lastSearchedAt": "2026-12-17T18:27:18.701Z",
   "seen": {
     "https://zhuanlan.zhihu.com/p/2104578991680131880": {
       "signature": "e55162e5521241410ffaaa9f84e8f68cd228f13a",
@@ -373,9 +373,19 @@
       "processedAt": "2026-12-16T21:44:39.572Z"
     },
     "https://www.163.com/dy/article/LE96HV4L0538V6NF.html": {
-      "signature": "5073caf587001911b584099a28ef563ea6a28642",
+      "signature": "412826b99e1da592f8248e6445a7ef73ac1be9b7",
       "status": "imported",
-      "processedAt": "2026-12-16T21:44:39.572Z"
+      "processedAt": "2026-12-17T18:27:18.701Z"
+    },
+    "https://kuku.baidu.com/landing/tscp_doc/5eded0513971813fc5656ad6ed50c083": {
+      "signature": "69381a2fa5a0d4a2ae2c1caba6e89c677058903a",
+      "status": "ignored",
+      "processedAt": "2026-12-17T18:27:18.701Z"
+    },
+    "https://c.m.163.com/news/a/LE40ML6E0538V6NF.html": {
+      "signature": "1ffe286f04c7fc4e615d66e66476d5e6ef435bc4",
+      "status": "ignored",
+      "processedAt": "2026-12-17T18:27:18.701Z"
     }
   },
   "pending": [
@@ -386,14 +396,6 @@
       "signature": "986d5be9648d8800bb9d7fa734b53dbf8c1d4ac7",
       "ipId": "wuthering-waves",
       "ipName": "鸣潮"
-    },
-    {
-      "url": "https://kuku.baidu.com/landing/tscp_doc/5eded0513971813fc5656ad6ed50c083",
-      "title": "第五人格×KFC联动全解析：三弹限定皮肤获取方式与时间线汇总",
-      "description": "《第五人格》与肯德基的联动，是游戏官方与快餐品牌合作推出的限定活动，核心内容包括限定皮肤、联动套餐兑换码以及线下主题店体验。玩家通过完成游戏内对战任务可免费 ...",
-      "signature": "69381a2fa5a0d4a2ae2c1caba6e89c677058903a",
-      "ipId": "identity-v",
-      "ipName": "第五人格"
     }
   ],
   "history": [
@@ -656,7 +658,17 @@
       "errors": 1,
       "searchCredits": 6,
       "scrapeCredits": 5
+    },
+    {
+      "at": "2026-12-17T18:27:18.701Z",
+      "results": 30,
+      "candidates": 4,
+      "processed": 4,
+      "imported": 1,
+      "errors": 1,
+      "searchCredits": 6,
+      "scrapeCredits": 4
     }
   ],
-  "totalEstimatedCredits": 279
+  "totalEstimatedCredits": 289
 }
