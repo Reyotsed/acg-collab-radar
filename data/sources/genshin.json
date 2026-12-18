@@ -2673,6 +2673,12 @@
       "contentHash": "7c6992dfec209b17def31fd158a47570e11bd0db",
       "processedAt": "2026-12-16T21:44:31.360Z",
       "reason": "标题未命中候选词"
+    },
+    "168422": {
+      "status": "ignored",
+      "contentHash": "d43a5a05613a29f202bcd15ae5584e16c28780b9",
+      "processedAt": "2026-12-18T06:36:07.934Z",
+      "reason": "标题未命中候选词"
     }
   }
 }
