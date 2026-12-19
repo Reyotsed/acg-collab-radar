@@ -1420,5 +1420,63 @@
         "tier": "media"
       }
     ]
+  },
+  {
+    "id": "imported-56db3fc850de",
+    "ipIds": [
+      "sanrio"
+    ],
+    "title": "Starbucks聯乘Sanrio玉桂狗Cinnamoroll系列開搶！ 咖啡杯/保溫杯/毛公仔盲盒/卡套/環保袋 1招免費送鎖匙扣",
+    "brand": "Starbucks（星巴克）",
+    "brandShort": "S",
+    "category": "coffee",
+    "region": "中国香港",
+    "location": "香港及澳門全線星巴克分店及網上商店；8間主題/打卡分店：旺角家樂坊、東涌東堤灣畔、啟德AIRSIDE、銅鑼灣Fashion Walk、北角北角匯、大埔大埔超級城、永安、屯門V City",
+    "startDate": "2026-12-11",
+    "endDate": null,
+    "endRule": "while_supplies_last",
+    "announcedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "summary": "Starbucks與Sanrio的Cinnamoroll（玉桂狗）在香港及澳門推出聯乘企劃：2026年12月11日起於全線分店及網上商店發售限定商品，並設8間主題/打卡分店（至2027年1月10日）、8店限定狗掌拉花（至2027年1月3日）及節日甜點；2026年12月18日推出第二波4款冬日杯款，並將首輪兩款會員專享商品開放予所有顧客選購。部分商品及贈品標明售完即止或送完即止。",
+    "tags": [
+      "Starbucks",
+      "Sanrio",
+      "玉桂狗",
+      "Cinnamoroll",
+      "咖啡聯乘",
+      "香港",
+      "澳門",
+      "聯名周邊"
+    ],
+    "sources": [
+      {
+        "title": "赤柱廣場海濱節拍聖誕市集開鑼 記者直擊逾100檔必食米芝蓮／雪米糍Gelato／Mulled Wine（附免費穿梭巴士班次） | U Food 香港餐廳及飲食資訊優惠網站",
+        "source": "ufood.com.hk",
+        "url": "https://ufood.com.hk/restaurant/news/detail/20123313/starbucks%E8%81%AF%E4%B9%98sanrio%E7%8E%89%E6%A1%82%E7%8B%97cinnamoroll%E7%B3%BB%E5%88%97%E9%96%8B%E6%90%B6-%E5%92%96%E5%95%A1%E6%9D%AF-%E4%BF%9D%E6%BA%AB%E6%9D%AF-%E6%AF%9B%E5%85%AC%E4%BB%94%E7%9B%B2%E7%9B%92-%E5%8D%A1%E5%A5%97-Sanrio%E7%B2%BE%E5%93%81-%E6%8B%9B%E5%85%8D%E8%B2%BB%E9%80%81%E9%8E%96%E5%8C%99%E6%89%A3-Sanrio%E8%81%AF%E4%B9%98-%E7%8E%89%E6%A1%82%E7%8B%97",
+        "publishedAt": "2026-12-11",
+        "tier": "media"
+      },
+      {
+        "title": "ChineseFoodWiki：Starbucks (Hong Kong & Macau) × Sanrio Cinnamoroll / 玉桂狗",
+        "source": "Chinese Food Wiki",
+        "url": "https://www.chinesefoodwiki.org/index.php?title=Drink_IP_Collab_Timeline&oldid=3200#collab-c2fa40d05177",
+        "publishedAt": "2026-12-19",
+        "tier": "media"
+      },
+      {
+        "title": "U Food second wave",
+        "source": "U Food second wave",
+        "url": "https://ufood.com.hk/restaurant/news/detail/20124962/starbucks%E6%96%B0%E5%93%81-%E7%8E%89%E6%A1%82%E7%8B%97%E8%BF%B7%E5%BF%85%E6%90%B6-cinnamoroll-starbucks-%E7%AC%AC%E4%BA%8C%E6%B3%A2%E8%81%AF%E4%B9%98%E7%B2%BE%E5%93%81-%E6%9C%88-%E6%97%A5%E7%99%BB%E5%A0%B4-%E8%B2%B7%E8%AE%8A%E8%89%B2%E7%92%B0%E4%BF%9D%E6%9D%AF%E5%8D%B3%E9%80%81%E5%A4%A7%E6%9D%AF%E8%A3%9D%E6%89%8B%E8%AA%BF%E9%A3%B2%E5%93%81-%E9%A6%96%E8%BC%AA%E4%BA%BA%E6%B0%A3%E6%9C%83%E5%93%A1%E5%B0%88%E4%BA%AB%E6%AF%9B%E5%85%AC%E4%BB%94%E5%90%8C%E6%AD%A5%E9%96%8B%E6%94%BE%E4%BA%88%E5%85%AC%E7%9C%BE%E9%81%B8%E8%B3%BC",
+        "publishedAt": "2026-12-19",
+        "tier": "media"
+      },
+      {
+        "title": "Starbucks Hong Kong",
+        "source": "Starbucks Hong Kong",
+        "url": "https://www.starbucks.com.hk/en/collections/cinnamoroll",
+        "publishedAt": "2026-12-19",
+        "tier": "media"
+      }
+    ]
   }
 ]
