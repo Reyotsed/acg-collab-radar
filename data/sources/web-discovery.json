@@ -1,6 +1,6 @@
 {
   "source": "web-discovery",
-  "lastSearchedAt": "2026-12-18T18:07:50.229Z",
+  "lastSearchedAt": "2026-12-19T17:38:23.002Z",
   "seen": {
     "https://zhuanlan.zhihu.com/p/2104578991680131880": {
       "signature": "e55162e5521241410ffaaa9f84e8f68cd228f13a",
@@ -396,6 +396,16 @@
       "signature": "8039817467bcb389563a1380fba002b3cd14f922",
       "status": "ignored",
       "processedAt": "2026-12-18T18:07:50.229Z"
+    },
+    "https://www.google.com/goto?url=CAESWwHEIkXXe4AqlFIpHRX7FTo_e7qhtkRZrS12lqrzSwB0mbjewy_6UVSb3Pe5JWoERdW9nfT8XP2nThHMjOYw9mZsNLziCcHpwySjGfPhMDm2uutl_eer1mW2fmQ&gsessionid=IKlpahia85s6I4tTN9Fv-jNR6XFpH1JpARKmSUCuoUh8BiOoy34itQ": {
+      "signature": "9cb6804a1ab66301e3ba92758076a93b7485f8e1",
+      "status": "ignored",
+      "processedAt": "2026-12-19T17:38:23.002Z"
+    },
+    "https://www.google.com/goto?url=CAEShgEBxCJF1xO4DVLbV48T1YYuww4qpMFeZ85R852q3yrdIGNnj3QqXwcOuziknid03n-Q7rinXqErDy4zXiawrFRUPHY8NXsnurmZaNMveFHWoKWcR6u9JYimeRcBQz2dYPnsAbXLCJ4lWV9H5VhmfsRiMZ7-VIy9IVTZFF3qkzzuHGk6C2KUEQ&gsessionid=SZ8_KzrUUGq4Re5Or5hVY6yiAOmxEaw1fVNlm6CF06tGuw9k62UU-A": {
+      "signature": "1874a3733f30a35c7f96d8b3338e26ff72cdaba0",
+      "status": "ignored",
+      "processedAt": "2026-12-19T17:38:23.002Z"
     }
   },
   "pending": [
@@ -406,6 +416,14 @@
       "signature": "986d5be9648d8800bb9d7fa734b53dbf8c1d4ac7",
       "ipId": "wuthering-waves",
       "ipName": "鸣潮"
+    },
+    {
+      "url": "https://www.google.com/goto?url=CAESrAEBxCJF12dyftp52PYXLixrECJtm0yOOZ4L-BjSUM9Q_Fu1rC-_zvOyEtd_FuQiId4DMhrfZROpES3isC54CXzy_IQtBFvPhB7bGdqMT2Bj-V8CarB_S9EvH_qpHkJUVXgKHh10hwUFMn9Eof-LSA4vnxfLrcjDx5MFXX5hZ2fAPCzCl7yg8wZDDkoIbwoE05GQHMTK5jvHaiEpQkBxpe0OP_pktFfG7qfY18I7&gsessionid=SZ8_KzrUUGq4Re5Or5hVY6yiAOmxEaw1fVNlm6CF06tGuw9k62UU-A",
+      "title": "《火影忍者》和《博人传》与麦当劳联名推出UNO : r/Naruto",
+      "description": "《火影忍者》和《博人传》与麦当劳联名推出UNO. Misc.",
+      "signature": "cd2ade79aee25a153e37478c1771745f8148fe84",
+      "ipId": "naruto",
+      "ipName": "火影忍者"
     }
   ],
   "history": [
@@ -688,7 +706,17 @@
       "errors": 1,
       "searchCredits": 6,
       "scrapeCredits": 3
+    },
+    {
+      "at": "2026-12-19T17:38:23.002Z",
+      "results": 22,
+      "candidates": 4,
+      "processed": 4,
+      "imported": 0,
+      "errors": 2,
+      "searchCredits": 6,
+      "scrapeCredits": 4
     }
   ],
-  "totalEstimatedCredits": 298
+  "totalEstimatedCredits": 308
 }
