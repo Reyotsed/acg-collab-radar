@@ -1,6 +1,6 @@
 {
   "source": "web-discovery",
-  "lastSearchedAt": "2026-12-19T17:38:23.002Z",
+  "lastSearchedAt": "2026-12-20T17:46:25.427Z",
   "seen": {
     "https://zhuanlan.zhihu.com/p/2104578991680131880": {
       "signature": "e55162e5521241410ffaaa9f84e8f68cd228f13a",
@@ -406,6 +406,21 @@
       "signature": "1874a3733f30a35c7f96d8b3338e26ff72cdaba0",
       "status": "ignored",
       "processedAt": "2026-12-19T17:38:23.002Z"
+    },
+    "https://www.google.com/goto?url=CAESWwHEIkXXiR6k5JVrt0yCEo9ASu8fZu_OiQEnMGtMsZlUXUaOmA5IKf5R8Y6QKi5H8B64GGDZ2-U_66anL-5Nx4o4NYZFt9QHsK-VI-te2nGNMe1_6-Cgzd5oaEA&gsessionid=4aqJykWe0yIT2oe6arDRNak5wgV8HvKVEMME3QtzjUK6fz5_g0WysQ": {
+      "signature": "9cb6804a1ab66301e3ba92758076a93b7485f8e1",
+      "status": "ignored",
+      "processedAt": "2026-12-20T17:46:25.427Z"
+    },
+    "https://www.google.com/goto?url=CAESYwHEIkXXY4r55h2KBc6Tvkk0ssX6NFxEAgWbPQqY7DrtlS-tBgl6QkOrservgumNLKQlf3k8PH6LDtTgEbgoQ91dk3fPwn6CDE5J6ZzBdccAgUP6jMdvQiVnwJz0KDVT-dHrmQ&gsessionid=4aqJykWe0yIT2oe6arDRNak5wgV8HvKVEMME3QtzjUK6fz5_g0WysQ": {
+      "signature": "c4735585f571f77b0dc020d5c99e5fe39f9bb9a8",
+      "status": "ignored",
+      "processedAt": "2026-12-20T17:46:25.427Z"
+    },
+    "https://www.google.com/goto?url=CAESeAHEIkXXPTlQw2dSTa4F60Yypla_uTPGchOnbfc4TIKLmkjODVYPFyegBEXKlIU-_Zt-8D306JOA4g1HfVE1oly11Ex3hSOD6_igqw2QO4H6R29aMwZsAdwC-877dTmcxGu7P2jEabTXpzIgQ2H0JXXVreiQr2ZxEw&gsessionid=1jgZctFPUs_eIWyMhTbUl_6j97hE8fOKRCAX55bkSKEdC65K6ucZ-Q": {
+      "signature": "19147d54b144d9f024df741b91e98108667e801f",
+      "status": "ignored",
+      "processedAt": "2026-12-20T17:46:25.427Z"
     }
   },
   "pending": [
@@ -424,6 +439,22 @@
       "signature": "cd2ade79aee25a153e37478c1771745f8148fe84",
       "ipId": "naruto",
       "ipName": "火影忍者"
+    },
+    {
+      "url": "https://www.google.com/goto?url=CAEShgEBxCJF1xyyEYotE50yJgzu2qvFbbayP8HsYR2LN6o76R2DJOMiVtMe8QNRcUoEmDBGMB8tFmCV1K5TYmahSxc4wPXi-aLu6-GCPPKrrI-ehbLI8XMiTRD7p9LEFYwFfGMiNCUXKYPhQtEVYa0qiVrR1_jLrzbRUXtSaEDuyWMNx-WQ_B4bpw&gsessionid=1jgZctFPUs_eIWyMhTbUl_6j97hE8fOKRCAX55bkSKEdC65K6ucZ-Q",
+      "title": "汉堡王联名活动一览：从明日方舟到田栩宁礼盒，限定套餐 ...",
+      "description": "两套均含联名游戏礼包兑换码1份，内含头像「可爱堡堡」、装饰物品「汉堡之王」以及折金票×5000。 联名包材也做了全套换装，包括主题堡盒、主题桶、主题纸袋和无纺布袋。线 ...",
+      "signature": "1874a3733f30a35c7f96d8b3338e26ff72cdaba0",
+      "ipId": "arknights",
+      "ipName": "明日方舟"
+    },
+    {
+      "url": "https://www.google.com/goto?url=CAESYAHEIkXXH53fmERWMaK9FnX1sseUc42qtDg2Kf49zgKBY8oJAUuvSAGyd7LR-F8ywwlViuNg-mCLxWKQha6htc56Wxd7hhXG2Df3LpyxiOOeYOApV0A8A4qhDQMb2dSVzw&gsessionid=1jgZctFPUs_eIWyMhTbUl_6j97hE8fOKRCAX55bkSKEdC65K6ucZ-Q",
+      "title": "绝区零×肯德基重磅联动，妄想天使周边抢购攻略！",
+      "description": "谁懂啊！刚刷到官方完整联动情报，妄想天使三小只直接空降肯德基，线下510 家主题店+ 三波限定套餐，实体谷、发光立牌、实用邦布周边一次性拉满，还有专属游戏兑换码白 ...",
+      "signature": "17ef370a7178e6b2bca5bd88f4e08afcd19ac4e3",
+      "ipId": "zzz",
+      "ipName": "绝区零"
     }
   ],
   "history": [
@@ -716,7 +747,17 @@
       "errors": 2,
       "searchCredits": 6,
       "scrapeCredits": 4
+    },
+    {
+      "at": "2026-12-20T17:46:25.427Z",
+      "results": 22,
+      "candidates": 7,
+      "processed": 5,
+      "imported": 0,
+      "errors": 2,
+      "searchCredits": 6,
+      "scrapeCredits": 5
     }
   ],
-  "totalEstimatedCredits": 308
+  "totalEstimatedCredits": 319
 }
