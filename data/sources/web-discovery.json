@@ -1,6 +1,6 @@
 {
   "source": "web-discovery",
-  "lastSearchedAt": "2026-12-20T17:46:25.427Z",
+  "lastSearchedAt": "2026-12-21T21:41:07.243Z",
   "seen": {
     "https://zhuanlan.zhihu.com/p/2104578991680131880": {
       "signature": "e55162e5521241410ffaaa9f84e8f68cd228f13a",
@@ -421,6 +421,21 @@
       "signature": "19147d54b144d9f024df741b91e98108667e801f",
       "status": "ignored",
       "processedAt": "2026-12-20T17:46:25.427Z"
+    },
+    "https://www.google.com/goto?url=CAEShgEBxCJF1xyyEYotE50yJgzu2qvFbbayP8HsYR2LN6o76R2DJOMiVtMe8QNRcUoEmDBGMB8tFmCV1K5TYmahSxc4wPXi-aLu6-GCPPKrrI-ehbLI8XMiTRD7p9LEFYwFfGMiNCUXKYPhQtEVYa0qiVrR1_jLrzbRUXtSaEDuyWMNx-WQ_B4bpw&gsessionid=1jgZctFPUs_eIWyMhTbUl_6j97hE8fOKRCAX55bkSKEdC65K6ucZ-Q": {
+      "signature": "1874a3733f30a35c7f96d8b3338e26ff72cdaba0",
+      "status": "ignored",
+      "processedAt": "2026-12-21T21:41:07.243Z"
+    },
+    "https://www.google.com/goto?url=CAESYAHEIkXXH53fmERWMaK9FnX1sseUc42qtDg2Kf49zgKBY8oJAUuvSAGyd7LR-F8ywwlViuNg-mCLxWKQha6htc56Wxd7hhXG2Df3LpyxiOOeYOApV0A8A4qhDQMb2dSVzw&gsessionid=1jgZctFPUs_eIWyMhTbUl_6j97hE8fOKRCAX55bkSKEdC65K6ucZ-Q": {
+      "signature": "17ef370a7178e6b2bca5bd88f4e08afcd19ac4e3",
+      "status": "ignored",
+      "processedAt": "2026-12-21T21:41:07.243Z"
+    },
+    "https://www.worldjournal.com/wj/story/125000/9941318?zh-cn": {
+      "signature": "19147d54b144d9f024df741b91e98108667e801f",
+      "status": "ignored",
+      "processedAt": "2026-12-21T21:41:07.243Z"
     }
   },
   "pending": [
@@ -439,35 +454,9 @@
       "signature": "cd2ade79aee25a153e37478c1771745f8148fe84",
       "ipId": "naruto",
       "ipName": "火影忍者"
-    },
-    {
-      "url": "https://www.google.com/goto?url=CAEShgEBxCJF1xyyEYotE50yJgzu2qvFbbayP8HsYR2LN6o76R2DJOMiVtMe8QNRcUoEmDBGMB8tFmCV1K5TYmahSxc4wPXi-aLu6-GCPPKrrI-ehbLI8XMiTRD7p9LEFYwFfGMiNCUXKYPhQtEVYa0qiVrR1_jLrzbRUXtSaEDuyWMNx-WQ_B4bpw&gsessionid=1jgZctFPUs_eIWyMhTbUl_6j97hE8fOKRCAX55bkSKEdC65K6ucZ-Q",
-      "title": "汉堡王联名活动一览：从明日方舟到田栩宁礼盒，限定套餐 ...",
-      "description": "两套均含联名游戏礼包兑换码1份，内含头像「可爱堡堡」、装饰物品「汉堡之王」以及折金票×5000。 联名包材也做了全套换装，包括主题堡盒、主题桶、主题纸袋和无纺布袋。线 ...",
-      "signature": "1874a3733f30a35c7f96d8b3338e26ff72cdaba0",
-      "ipId": "arknights",
-      "ipName": "明日方舟"
-    },
-    {
-      "url": "https://www.google.com/goto?url=CAESYAHEIkXXH53fmERWMaK9FnX1sseUc42qtDg2Kf49zgKBY8oJAUuvSAGyd7LR-F8ywwlViuNg-mCLxWKQha6htc56Wxd7hhXG2Df3LpyxiOOeYOApV0A8A4qhDQMb2dSVzw&gsessionid=1jgZctFPUs_eIWyMhTbUl_6j97hE8fOKRCAX55bkSKEdC65K6ucZ-Q",
-      "title": "绝区零×肯德基重磅联动，妄想天使周边抢购攻略！",
-      "description": "谁懂啊！刚刷到官方完整联动情报，妄想天使三小只直接空降肯德基，线下510 家主题店+ 三波限定套餐，实体谷、发光立牌、实用邦布周边一次性拉满，还有专属游戏兑换码白 ...",
-      "signature": "17ef370a7178e6b2bca5bd88f4e08afcd19ac4e3",
-      "ipId": "zzz",
-      "ipName": "绝区零"
     }
   ],
   "history": [
-    {
-      "at": "2026-11-19T08:49:08.813Z",
-      "results": 30,
-      "candidates": 9,
-      "processed": 5,
-      "imported": 0,
-      "errors": 0,
-      "searchCredits": 6,
-      "scrapeCredits": 5
-    },
     {
       "at": "2026-11-20T08:33:14.475Z",
       "results": 30,
@@ -757,7 +746,17 @@
       "errors": 2,
       "searchCredits": 6,
       "scrapeCredits": 5
+    },
+    {
+      "at": "2026-12-21T21:41:07.243Z",
+      "results": 21,
+      "candidates": 5,
+      "processed": 5,
+      "imported": 0,
+      "errors": 2,
+      "searchCredits": 6,
+      "scrapeCredits": 5
     }
   ],
-  "totalEstimatedCredits": 319
+  "totalEstimatedCredits": 330
 }
