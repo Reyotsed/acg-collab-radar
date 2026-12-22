@@ -151,6 +151,12 @@
       "processedAt": "2026-11-05T11:39:15.619Z",
       "reason": "标题未命中候选词"
     },
+    "2804": {
+      "status": "ignored",
+      "contentHash": "a22801a2830bbdf5390e3eb4ac39acd92b2bb7a9",
+      "processedAt": "2026-12-22T19:55:18.252Z",
+      "reason": "标题未命中候选词"
+    },
     "2808": {
       "status": "ignored",
       "contentHash": "fe154213e6821d445e5b64ea064f88b517313d79",

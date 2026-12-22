@@ -1,6 +1,6 @@
 {
   "source": "web-discovery",
-  "lastSearchedAt": "2026-12-21T21:41:07.243Z",
+  "lastSearchedAt": "2026-12-22T19:55:20.788Z",
   "seen": {
     "https://zhuanlan.zhihu.com/p/2104578991680131880": {
       "signature": "e55162e5521241410ffaaa9f84e8f68cd228f13a",
@@ -436,6 +436,11 @@
       "signature": "19147d54b144d9f024df741b91e98108667e801f",
       "status": "ignored",
       "processedAt": "2026-12-21T21:41:07.243Z"
+    },
+    "https://api.socialbeta.com/campaign/27669": {
+      "signature": "a4eecfe1491a9c08d5c45f917f4c64b7469c1859",
+      "status": "ignored",
+      "processedAt": "2026-12-22T19:55:20.788Z"
     }
   },
   "pending": [
@@ -454,19 +459,17 @@
       "signature": "cd2ade79aee25a153e37478c1771745f8148fe84",
       "ipId": "naruto",
       "ipName": "火影忍者"
+    },
+    {
+      "url": "https://www.reddit.com/r/SpyxFamily/comments/1yo9ukn/us_alert_mcdonalds_happy_meal_toy_is_the_anime?tl=zh-hans",
+      "title": "美国提醒：麦当劳开心乐园餐现在送的是动漫主题UNO 卡牌",
+      "description": "我上次这么做还是在他们推出三丽鸥/游戏王联名款的时候，我记得我问过的每家店都很乐意让我看看有没有我想要的那款，还愿意单独卖给我。",
+      "signature": "53d523bfcfe41fc201a594f7eb835859f47148be",
+      "ipId": "sanrio",
+      "ipName": "三丽鸥"
     }
   ],
   "history": [
-    {
-      "at": "2026-11-20T08:33:14.475Z",
-      "results": 30,
-      "candidates": 9,
-      "processed": 5,
-      "imported": 0,
-      "errors": 0,
-      "searchCredits": 6,
-      "scrapeCredits": 5
-    },
     {
       "at": "2026-11-21T08:18:08.932Z",
       "results": 29,
@@ -756,7 +759,17 @@
       "errors": 2,
       "searchCredits": 6,
       "scrapeCredits": 5
+    },
+    {
+      "at": "2026-12-22T19:55:20.788Z",
+      "results": 14,
+      "candidates": 4,
+      "processed": 4,
+      "imported": 0,
+      "errors": 3,
+      "searchCredits": 6,
+      "scrapeCredits": 4
     }
   ],
-  "totalEstimatedCredits": 330
+  "totalEstimatedCredits": 340
 }
