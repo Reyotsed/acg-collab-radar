@@ -313,6 +313,12 @@
       "processedAt": "2026-11-05T11:38:02.579Z",
       "reason": "标题未命中候选词"
     },
+    "3025": {
+      "status": "ignored",
+      "contentHash": "431578913f00b559075ad33e85d23ed483f14b9c",
+      "processedAt": "2026-12-23T19:36:38.901Z",
+      "reason": "标题未命中候选词"
+    },
     "3029": {
       "status": "ignored",
       "contentHash": "e1150d0bc62aba55688a3a2c8709db7e93b5934e",
@@ -449,6 +455,12 @@
       "status": "ignored",
       "contentHash": "5ab0e2a7d2845777b533f3949e433dcd586242f8",
       "processedAt": "2026-11-05T11:38:12.053Z",
+      "reason": "标题未命中候选词"
+    },
+    "4911": {
+      "status": "ignored",
+      "contentHash": "a2da8b8d6bdab47986fe5dd5668a55b7ade12d22",
+      "processedAt": "2026-12-23T19:36:38.899Z",
       "reason": "标题未命中候选词"
     },
     "4912": {
@@ -779,6 +791,12 @@
       "status": "ignored",
       "contentHash": "c5467c28b12e30b6d050cc7d792037266d0bca04",
       "processedAt": "2026-11-16T07:59:20.147Z",
+      "reason": "标题未命中候选词"
+    },
+    "6237": {
+      "status": "ignored",
+      "contentHash": "c82175903a170d985b506bc3bad607ff4c518924",
+      "processedAt": "2026-12-23T19:36:38.900Z",
       "reason": "标题未命中候选词"
     },
     "6238": {
@@ -1997,6 +2015,12 @@
       "status": "ignored",
       "contentHash": "b8c0ce5a22ff65dca7b375a6a9f704f67c7f1566",
       "processedAt": "2026-11-08T18:22:06.497Z",
+      "reason": "标题未命中候选词"
+    },
+    "0782": {
+      "status": "ignored",
+      "contentHash": "cd1d5b461e3f0dfb87d2f54e9794e36de1bac811",
+      "processedAt": "2026-12-23T19:36:38.902Z",
       "reason": "标题未命中候选词"
     }
   }

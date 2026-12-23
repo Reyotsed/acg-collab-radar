@@ -1,6 +1,6 @@
 {
   "source": "web-discovery",
-  "lastSearchedAt": "2026-12-22T19:55:20.788Z",
+  "lastSearchedAt": "2026-12-23T19:36:42.110Z",
   "seen": {
     "https://zhuanlan.zhihu.com/p/2104578991680131880": {
       "signature": "e55162e5521241410ffaaa9f84e8f68cd228f13a",
@@ -441,6 +441,11 @@
       "signature": "a4eecfe1491a9c08d5c45f917f4c64b7469c1859",
       "status": "ignored",
       "processedAt": "2026-12-22T19:55:20.788Z"
+    },
+    "https://maps.apple.com/place?place-id=H2710I3F97BDEDEFF81&address=Zhongshan+East+Road+No.508+Enjoy+Outlets+Floor+1%2C+Chang%27an%2C+Shijiazhuang%2C+Hebei+China&coordinate=38.043068%2C114.555024&name=KFC+%28Shijiazhuang+Dongsheng+Guangchang+Branch%29&_provider=57879": {
+      "signature": "11444866f7da26d4893fe87b4e811d0f2a0ce382",
+      "status": "ignored",
+      "processedAt": "2026-12-23T19:36:42.110Z"
     }
   },
   "pending": [
@@ -470,16 +475,6 @@
     }
   ],
   "history": [
-    {
-      "at": "2026-11-21T08:18:08.932Z",
-      "results": 29,
-      "candidates": 13,
-      "processed": 5,
-      "imported": 0,
-      "errors": 0,
-      "searchCredits": 6,
-      "scrapeCredits": 5
-    },
     {
       "at": "2026-11-22T07:59:57.596Z",
       "results": 30,
@@ -769,7 +764,17 @@
       "errors": 3,
       "searchCredits": 6,
       "scrapeCredits": 4
+    },
+    {
+      "at": "2026-12-23T19:36:42.110Z",
+      "results": 22,
+      "candidates": 4,
+      "processed": 4,
+      "imported": 0,
+      "errors": 3,
+      "searchCredits": 6,
+      "scrapeCredits": 4
     }
   ],
-  "totalEstimatedCredits": 340
+  "totalEstimatedCredits": 350
 }
