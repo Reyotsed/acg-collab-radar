@@ -1,6 +1,6 @@
 {
   "source": "web-discovery",
-  "lastSearchedAt": "2026-12-23T19:36:42.110Z",
+  "lastSearchedAt": "2026-12-25T07:40:14.489Z",
   "seen": {
     "https://zhuanlan.zhihu.com/p/2104578991680131880": {
       "signature": "e55162e5521241410ffaaa9f84e8f68cd228f13a",
@@ -446,6 +446,11 @@
       "signature": "11444866f7da26d4893fe87b4e811d0f2a0ce382",
       "status": "ignored",
       "processedAt": "2026-12-23T19:36:42.110Z"
+    },
+    "https://www.worldjournal.com/wj/story/125000/9941318?zh-cn=": {
+      "signature": "19147d54b144d9f024df741b91e98108667e801f",
+      "status": "ignored",
+      "processedAt": "2026-12-25T07:40:14.489Z"
     }
   },
   "pending": [
@@ -472,19 +477,25 @@
       "signature": "53d523bfcfe41fc201a594f7eb835859f47148be",
       "ipId": "sanrio",
       "ipName": "三丽鸥"
+    },
+    {
+      "url": "https://www.reddit.com/r/PokeInvesting/comments/1urhdh9/mcdonalds_japan_teases_next_pokemon_x_happy_meal?tl=zh-hans",
+      "title": "日本麦当劳预告下一期宝可梦联名开心乐园餐活动！",
+      "description": "日本麦当劳预告下一期宝可梦联名开心乐园餐活动！ … 麦当劳宝可梦集换式卡牌游戏联动活动将于11月启动，庆祝宝可梦30周年！",
+      "signature": "6cf1f84bacb41e638464b5125b4ff12ab594c492",
+      "ipId": "pokemon",
+      "ipName": "宝可梦"
+    },
+    {
+      "url": "https://maps.apple.com/place?place-id=H2710I3F97BDEDEFF81&address=Zhongshan+East+Road+No.508+Enjoy+Outlets+Floor+1%2C+Chang%27an%2C+Shijiazhuang%2C+Hebei+China&coordinate=38.043068%2C114.555024&name=KFC+%28Shijiazhuang+Dongsheng+Guangchang+Branch%29&_provider=57879",
+      "title": "KFC (Shijiazhuang Dongsheng Guangchang Branch)",
+      "description": "# KFC (Shijiazhuang Dongsheng Guangchang Branch)\n肯德基(石家庄东胜广场店)\n\n## Ratings & Reviews\n[![Dianping](https://gspe21-ssl.ls.apple.com/attributionsearch/button-dianping-2@2x.png)![Dianping](https://gspe21-ssl.ls.apple.com/attributionsearch/snippet-dianping-logo-2@2x.png)](http://m.dianping.com/shop/883017802/review_all?msource=applemaps)[洋快餐肯德基吃了好多年……\\\n港曰广场店，离家近，服务优更愿意去它家吃\\\n汉堡🍔总能叫我快速补充能量，花费不高\\\n土豆条也是我喜欢的零食之一\\\n鸡腿🍗黄金sp 鸡排好吃\\\n「经典超值全家桶」内涵丰富\\\n夏季空调特别舒服\\\n服务也是温馨周到\\\n……](https://au.is.autonavi.com/actionurl/com.dianping?id=883017802&component=review&cid=3416077415&action=view&language=en-US) [来东胜广场的肯德基吃个工作餐。\\\n当天正好在搞活动，不知道在和哪个游戏联名，好像是绝区零？店里装修的花里胡哨的，挺有氛围的[笑哭][笑哭][笑哭]\\\n[米饭]口味：我点的是两个汉堡，一个是香辣鸡腿，还有一个是大虾堡，那个大虾堡虽然个头不大吧，但是里面的虾还是挺多的，非常的鲜嫩好吃。\\\n[服务铃]服务：出餐也很快，下单之后没有两分钟就出餐了。](https://au.is.autonavi.com/actionurl/com.dianping?id=883017802&component=review&cid=3409533213&action=view&language=en-US) [店里干净整洁，服务很及时到位，好吃！](https://au.is.autonavi.com/actionurl/com.dianping?id=883017802&component=review&cid=3385998234&action=view&language=en-US)",
+      "signature": "66855290873e8d83e8777ee779ab1bf88b9fdc72",
+      "ipId": "zzz",
+      "ipName": "绝区零"
     }
   ],
   "history": [
-    {
-      "at": "2026-11-22T07:59:57.596Z",
-      "results": 30,
-      "candidates": 11,
-      "processed": 5,
-      "imported": 1,
-      "errors": 0,
-      "searchCredits": 6,
-      "scrapeCredits": 5
-    },
     {
       "at": "2026-11-23T09:06:21.452Z",
       "results": 29,
@@ -774,7 +785,17 @@
       "errors": 3,
       "searchCredits": 6,
       "scrapeCredits": 4
+    },
+    {
+      "at": "2026-12-25T07:40:14.489Z",
+      "results": 12,
+      "candidates": 6,
+      "processed": 5,
+      "imported": 0,
+      "errors": 4,
+      "searchCredits": 6,
+      "scrapeCredits": 5
     }
   ],
-  "totalEstimatedCredits": 350
+  "totalEstimatedCredits": 361
 }
