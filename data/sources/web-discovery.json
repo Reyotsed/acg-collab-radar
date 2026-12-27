@@ -1,6 +1,6 @@
 {
   "source": "web-discovery",
-  "lastSearchedAt": "2026-12-26T07:17:31.348Z",
+  "lastSearchedAt": "2026-12-27T18:30:03.137Z",
   "seen": {
     "https://zhuanlan.zhihu.com/p/2104578991680131880": {
       "signature": "e55162e5521241410ffaaa9f84e8f68cd228f13a",
@@ -493,19 +493,25 @@
       "signature": "4f1612b18ef68174fded69966f3d18db412b95c0",
       "ipId": "pokemon",
       "ipName": "宝可梦"
+    },
+    {
+      "url": "https://www.reddit.com/r/PokeInvesting/comments/1ws6fqz/mcdonalds_pokemon_tcg_promotion_to_launch_in?tl=zh-hans",
+      "title": "麦当劳宝可梦集换式卡牌游戏联动活动将于11月推出，庆祝 ...",
+      "description": "麦当劳宝可梦集换式卡牌游戏联动活动将于11月推出，庆祝30周年！ … 推出英文版的汉堡皮卡丘，给日文版彻底钉上最后一颗钉子。",
+      "signature": "53b12204f70a835b6276b7c1a08145330c518831",
+      "ipId": "pokemon",
+      "ipName": "宝可梦"
+    },
+    {
+      "url": "https://www.4anet.com/p/01map4a2wpy9sykncsfz7k0yjw",
+      "title": "茉莉奶白联动无限暖暖，精准戳爆少女心",
+      "description": "根据联动说明，活动期间，茉莉奶白将推出多种套餐，并设计了无限暖暖联名包装套组、无限暖暖联名小卡、无限暖暖应援扇挂件、无限暖暖迷你对杯等多种精美周边，力图激发消费 ...",
+      "signature": "7788d21a7e461e10e062850ed0a86b2823178972",
+      "ipId": "infinity-nikki",
+      "ipName": "无限暖暖"
     }
   ],
   "history": [
-    {
-      "at": "2026-11-24T10:56:20.427Z",
-      "results": 30,
-      "candidates": 7,
-      "processed": 5,
-      "imported": 0,
-      "errors": 0,
-      "searchCredits": 6,
-      "scrapeCredits": 5
-    },
     {
       "at": "2026-11-25T09:52:27.044Z",
       "results": 30,
@@ -795,7 +801,17 @@
       "errors": 4,
       "searchCredits": 6,
       "scrapeCredits": 5
+    },
+    {
+      "at": "2026-12-27T18:30:03.137Z",
+      "results": 18,
+      "candidates": 7,
+      "processed": 5,
+      "imported": 0,
+      "errors": 5,
+      "searchCredits": 6,
+      "scrapeCredits": 5
     }
   ],
-  "totalEstimatedCredits": 372
+  "totalEstimatedCredits": 383
 }
