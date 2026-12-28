@@ -1478,5 +1478,46 @@
         "tier": "media"
       }
     ]
+  },
+  {
+    "id": "imported-27d831e238ad",
+    "ipIds": [
+      "infinity-nikki"
+    ],
+    "title": "《无限暖暖》×茉莉奶白联动PV——「于星光谱写对白」",
+    "brand": "茉莉奶白 (Molly Tea)",
+    "brandShort": "茉",
+    "category": "tea",
+    "region": "中国大陆",
+    "location": "未公布",
+    "startDate": "2026-12-31",
+    "endDate": null,
+    "announcedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "summary": "《无限暖暖》与茉莉奶白（Molly Tea）推出联动企划，主题为「于星光谱写对白」（暖暖星光演唱会），官方联动PV发布，联动活动于12月31日正式上线；饮品及周边等具体联动情报将在稍后发布的官方联动详情中公布，目前尚未公开。",
+    "tags": [
+      "游戏联动",
+      "茶饮",
+      "无限暖暖",
+      "茉莉奶白",
+      "暖暖星光演唱会",
+      "联动PV"
+    ],
+    "sources": [
+      {
+        "title": "把星光藏进粉色里，这场跨年演唱会想和你一起唱|无限暖暖|茉莉奶白|暖暖星光演唱会|昨日之城，明日之声_新浪新闻",
+        "source": "sina.cn",
+        "url": "https://sina.cn/news/detail/5379952116761141.html",
+        "publishedAt": "2026-12-28",
+        "tier": "media"
+      },
+      {
+        "title": "ChineseFoodWiki：茉莉奶白 (Molly Tea) × Infinity Nikki / 《无限暖暖》 (“于星光谱写对白”; 暖暖星光演唱会)",
+        "source": "Chinese Food Wiki",
+        "url": "https://www.chinesefoodwiki.org/index.php?title=Drink_IP_Collab_Timeline&oldid=3212#collab-761e8c80efae",
+        "publishedAt": "2026-12-28",
+        "tier": "media"
+      }
+    ]
   }
 ]
