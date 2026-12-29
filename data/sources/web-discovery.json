@@ -1,6 +1,6 @@
 {
   "source": "web-discovery",
-  "lastSearchedAt": "2026-12-28T23:23:34.673Z",
+  "lastSearchedAt": "2026-12-29T20:47:55.139Z",
   "seen": {
     "https://zhuanlan.zhihu.com/p/2104578991680131880": {
       "signature": "e55162e5521241410ffaaa9f84e8f68cd228f13a",
@@ -537,8 +537,8 @@
     {
       "url": "https://www.instagram.com/p/DhUINOknwlJ",
       "title": "🍔 麦当劳宝可梦联名来袭！开心乐园餐开箱 ...",
-      "description": "換領詳情由12月11日上午4時起，只要經麥當勞App、餐廳自助點餐機或者櫃檯買開心樂園餐，就可以免費獲贈Pokémon系列玩具一個同隨機集換式卡牌兩張，數量有限，換完即止（ ...",
-      "signature": "fa853bb1b7c0e006a5c0964ac29cce3530423911",
+      "description": "Mcdonald x Pokemon联动第三周 麦当劳宝可梦开箱！3款盒玩+6张卡牌一次看✨ 冲着这波宝可梦开心乐园餐去的，一口气入手了3盒，摆在桌上真的太可爱啦 这次开到的盒玩 ...",
+      "signature": "8532665d364f22fddbde0ae7328cd719591d3741",
       "ipId": "pokemon",
       "ipName": "宝可梦"
     },
@@ -553,8 +553,8 @@
     {
       "url": "https://www.instagram.com/reel/DhUpj5GuH7n",
       "title": "麦当劳× Pokémon 第二弹来啦！ 这次想要的是月亮伊布！很酷 ...",
-      "description": "麦当劳x Pokémon 联名Happy Meal 大马12月3日上线 ⚡⚡ 准备疯抢啦 大马McDonald's 宣布Pokémon 联名Happy Meal 将会在12月3日推出！超可爱的McD x Pokemon 打包盒小 ...",
-      "signature": "c94731d3b6396b7ca1faafb47419622b18246ee6",
+      "description": "这次真的要冲麦当劳了！ McDonald's Malaysia正式推出Pokémon Happy Meal联名系列，从12月3日（今天）起开卖，一共有15款超 ...",
+      "signature": "d2e61236e2615ce93456d0b8a59acd82a0c137fa",
       "ipId": "pokemon",
       "ipName": "宝可梦"
     },
@@ -581,19 +581,57 @@
       "signature": "50fd24f6f960b096cb95b44636e16dbbc9bbfa49",
       "ipId": "infinity-nikki",
       "ipName": "无限暖暖"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20261227A0A4K200",
+      "title": "之前能退，现在不能退？瑞幸原神联名预存套餐退款标准引争议",
+      "description": "12月14日，瑞幸咖啡与游戏《原神》联名活动上线，同步推出饮品预存套餐。 不少消费者反映，活动初期，尚未使用的预存饮品券还可以申请退款，但几天后再提交退款申请， ...",
+      "signature": "da9dc1fcbb8e7822076510b6d54a92a38da1f7f5",
+      "ipId": "genshin",
+      "ipName": "原神"
+    },
+    {
+      "url": "https://www.gamersky.com/news/202612/2282673.shtml",
+      "title": "国产超人气二游《明日方舟：终末地》联动必胜客！合作宣传 ...",
+      "description": "今日，《明日方舟：终末地》官方放出「终末地必胜派对」联动宣传PV，宣布将与必胜客中国展开线下消费联动，1分16秒的PV展示了干员齐聚披萨店的热闹派对画面。 视频欣赏：.",
+      "signature": "54f62691642050c92bfad2f35eba1db99ef182c8",
+      "ipId": "arknights-endfield",
+      "ipName": "明日方舟：终末地"
+    },
+    {
+      "url": "https://sgliulian.com/new-product/pokemon-happy-meals-are-coming-to-mcdonalds-singapore-dec-2026",
+      "title": "自带挂扣小餐盒+限定闪卡必须全套拿下！新加坡12月开售！",
+      "description": "麦当劳×宝可梦最新Happy Meal联动，自带挂扣小餐盒+限定闪卡必须全套拿下 ... 美版还将配合推出的专属数字小游戏. 玩家只需扫描餐盒上的QR Code. 就能进入虚拟 ...",
+      "signature": "7e2aa2ca734e1ecff450b85ba8539639b954f8a5",
+      "ipId": "pokemon",
+      "ipName": "宝可梦"
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5379327839699354.html",
+      "title": "从零食到游戏，超20 个品牌排队求喜羊羊联名",
+      "description": "12 月23 日，据蓝鲸新闻报道，自11 月底以来，超20 个品牌官宣与“喜羊羊与灰太狼”正式联名，评论区挤满求合作的品牌方。合作品牌包括百果园、蜜雪冰城、和平精英等， ...",
+      "signature": "3ebcaafce95a0d99ae560f21ee0928fc8180d7ed",
+      "ipId": "pleasant-goat",
+      "ipName": "喜羊羊与灰太狼"
+    },
+    {
+      "url": "https://www.sina.cn/gc/article/nkfekrx6444604.html",
+      "title": "哪些品牌和喜羊羊与灰太狼进行了新春联名合作？",
+      "description": "超20个品牌已官宣与喜羊羊与灰太狼展开新春联名，覆盖零食、茶饮、日化、游戏等多个品类，羊年春节前的这波联名潮自11月底持续升温。新春联名品牌阵容食品饮料：蜜雪冰 ...",
+      "signature": "39bde458a33b140af02ae2355938f06ab92c2707",
+      "ipId": "pleasant-goat",
+      "ipName": "喜羊羊与灰太狼"
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5379982307887982.html",
+      "title": "16 城联动，别跑空|这周搞什么二次元|恋与制作人",
+      "description": "12 月25 日至2027 年1 月17 日期间，全国16 城共举办179 场二次元主题活动。内容涵盖主题展、快闪、主题餐厅及餐饮联动，涉及恋与制作人、鸣潮、无限暖暖、鬼灭之刃、 ...",
+      "signature": "720bdfb350f0183533676b8c7dad0291d8f733fa",
+      "ipId": "love-and-producer",
+      "ipName": "恋与制作人"
     }
   ],
   "history": [
-    {
-      "at": "2026-11-26T09:32:05.098Z",
-      "results": 26,
-      "candidates": 4,
-      "processed": 4,
-      "imported": 0,
-      "errors": 0,
-      "searchCredits": 6,
-      "scrapeCredits": 4
-    },
     {
       "at": "2026-11-27T09:41:33.352Z",
       "results": 12,
@@ -883,7 +921,17 @@
       "errors": 5,
       "searchCredits": 6,
       "scrapeCredits": 5
+    },
+    {
+      "at": "2026-12-29T20:47:55.139Z",
+      "results": 30,
+      "candidates": 22,
+      "processed": 5,
+      "imported": 0,
+      "errors": 5,
+      "searchCredits": 6,
+      "scrapeCredits": 5
     }
   ],
-  "totalEstimatedCredits": 394
+  "totalEstimatedCredits": 405
 }
