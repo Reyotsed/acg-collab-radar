@@ -2799,6 +2799,18 @@
       "contentHash": "ad8865c849c54d1d07fe7ad0d9de67ce8f86f53a",
       "processedAt": "2026-12-30T20:15:16.424Z",
       "reason": "标题未命中候选词"
+    },
+    "168587": {
+      "status": "ignored",
+      "contentHash": "cf5e2c330a782a06a479ce9b70ecc6c04bdb71bd",
+      "processedAt": "2026-12-31T07:57:40.317Z",
+      "reason": "标题未命中候选词"
+    },
+    "168588": {
+      "status": "ignored",
+      "contentHash": "430fd16b191d50d629362d05213358391c69dedd",
+      "processedAt": "2026-12-31T07:57:40.314Z",
+      "reason": "标题未命中候选词"
     }
   }
 }
