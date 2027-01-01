@@ -1,6 +1,6 @@
 {
   "source": "web-discovery",
-  "lastSearchedAt": "2026-12-31T20:32:39.623Z",
+  "lastSearchedAt": "2027-01-01T20:52:28.615Z",
   "seen": {
     "https://zhuanlan.zhihu.com/p/2104578991680131880": {
       "signature": "e55162e5521241410ffaaa9f84e8f68cd228f13a",
@@ -717,19 +717,49 @@
       "signature": "1c55012e9ac3be9991637bbcbc272e85af9a9556",
       "ipId": "arknights-endfield",
       "ipName": "明日方舟：终末地"
+    },
+    {
+      "url": "https://www.animepilgrimage.com/zh/maps/event/type/collab-cafe",
+      "title": "动漫游戏联动咖啡厅正在举办",
+      "description": "进行中联动咖啡厅GiGO联名咖啡厅黑子的篮球12月19日～2月21日 · 进行中联动咖啡厅防风少年《野兽风暴咖啡厅in TreeVillage》12月26日～2月25日 · 进行中联动咖啡厅莉可丽丝 ...",
+      "signature": "f8a636ef3a0b4b49ca8246e2f5fc7d23a8eb7f2c",
+      "ipId": "wind-breaker",
+      "ipName": "防风少年"
+    },
+    {
+      "url": "https://m.sohu.com/a/942296133_122360228?pvid=000115_3w_a&scm=10001.8085_13-8085_13.0.0-0-0-0-0.0",
+      "title": "王者荣耀联动瑞幸咖啡",
+      "description": "王者荣耀联动瑞幸咖啡. … 视频已播放完毕… 分享 @川川云游戏搬砖#游戏# 王者荣耀联动瑞幸咖啡prompt-image -- 我是有底线的-",
+      "signature": "3062622b494c94ec2cefc7a96e89c1bedf772ada",
+      "ipId": "honor-of-kings",
+      "ipName": "王者荣耀"
+    },
+    {
+      "url": "https://zh.moegirl.org.cn/%E7%BB%88%E6%9C%AB%E5%9C%B0%E5%BF%85%E8%83%9C%E6%B4%BE%E5%AF%B9",
+      "title": "终末地必胜派对",
+      "description": "本条目介绍的是游戏《明日方舟：终末地》与必胜客的联动活动「终末地必胜派对」的合作宣传PV用曲。 在萌娘百科App 逛二次元社区、与AI 角色聊天，体验互动剧本。",
+      "signature": "f5a70b99ecb4340bdb21326ff436ecff18624936",
+      "ipId": "arknights-endfield",
+      "ipName": "明日方舟：终末地"
+    },
+    {
+      "url": "https://weibo.com/p/10080812815f543b6754a64be7a4f150402e82/super_index?a=2852&b=giftkey&c=5482675391",
+      "title": "恋与深空",
+      "description": "网页链接 @恋与深空 × @肯德基 联动曲PV《肯定幸福一整年》正式上线。 五位男主倾情献唱献舞，为猎人小姐送上第一波好运祝福～ 新​ ...全文. 48.6万次观看01:06.",
+      "signature": "acb0cb49d0654cd8c15e8c6c41a1dd4393c0f4c9",
+      "ipId": "love-and-deepspace",
+      "ipName": "恋与深空"
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5382135550055591.html",
+      "title": "联名正从年末限定变成开年常规|草莓熊Lotso|三国：冰河时代",
+      "description": "12 月30 日快消与二次元联名日报汇总跨年前茶饮咖啡四连开动态。古茗联动《魔道祖师》分两弹发布周边，瑞幸推出草莓熊全套周边，茉莉奶白与林里当日上线联名套餐。",
+      "signature": "93f374822f1ff8a2b1b5a220fdaa0f18e06f52ec",
+      "ipId": "mo-dao-zu-shi",
+      "ipName": "魔道祖师"
     }
   ],
   "history": [
-    {
-      "at": "2026-11-29T08:47:47.139Z",
-      "results": 30,
-      "candidates": 5,
-      "processed": 5,
-      "imported": 0,
-      "errors": 0,
-      "searchCredits": 6,
-      "scrapeCredits": 5
-    },
     {
       "at": "2026-11-30T09:52:38.697Z",
       "results": 30,
@@ -1019,7 +1049,17 @@
       "errors": 5,
       "searchCredits": 6,
       "scrapeCredits": 5
+    },
+    {
+      "at": "2027-01-01T20:52:28.615Z",
+      "results": 30,
+      "candidates": 38,
+      "processed": 5,
+      "imported": 0,
+      "errors": 5,
+      "searchCredits": 6,
+      "scrapeCredits": 5
     }
   ],
-  "totalEstimatedCredits": 427
+  "totalEstimatedCredits": 438
 }
